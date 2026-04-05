@@ -5,6 +5,7 @@ import { usePathname, useRouter } from 'next/navigation';
 import { useState, useEffect } from 'react';
 import { Search, Menu, X, BookOpen } from 'lucide-react';
 import { motion, AnimatePresence } from 'motion/react';
+import { ThemeToggle } from '@/components/theme-toggle';
 
 export function Navbar() {
   const [isScrolled, setIsScrolled] = useState(false);
@@ -84,11 +85,13 @@ export function Navbar() {
                   suppressHydrationWarning
                 />
               </form>
+              <ThemeToggle />
             </div>
           </nav>
 
           {/* Mobile Menu Button */}
           <div className="flex items-center gap-4 md:hidden">
+            <ThemeToggle />
             <button
               onClick={() => setIsMobileMenuOpen(!isMobileMenuOpen)}
               className="p-2 -mr-2 text-slate-600 dark:text-slate-300"
