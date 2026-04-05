@@ -3,6 +3,7 @@ import { Inter, Space_Grotesk } from 'next/font/google';
 import './globals.css';
 import { ThemeProvider } from '@/components/theme-provider';
 import { Navbar } from '@/components/navbar';
+import { InstallPWA } from '@/components/install-pwa';
 
 const inter = Inter({ subsets: ['latin'], variable: '--font-sans' });
 const spaceGrotesk = Space_Grotesk({ subsets: ['latin'], variable: '--font-display' });
@@ -10,6 +11,7 @@ const spaceGrotesk = Space_Grotesk({ subsets: ['latin'], variable: '--font-displ
 export const metadata: Metadata = {
   title: 'Better digitalnce | Question Papers Platform',
   description: 'Engineering Question Papers Platform organized semester-wise for easy access',
+  manifest: '/manifest.json',
 };
 
 export default function RootLayout({children}: {children: React.ReactNode}) {
@@ -21,6 +23,7 @@ export default function RootLayout({children}: {children: React.ReactNode}) {
           <main className="pt-14 min-h-screen flex flex-col">
             {children}
           </main>
+          <InstallPWA />
         </ThemeProvider>
       </body>
     </html>

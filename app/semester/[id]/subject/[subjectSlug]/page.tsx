@@ -45,16 +45,13 @@ export default function SubjectPage({ params }: { params: Promise<{ id: string; 
     // Convert view link to preview link for embedding
     embedUrl = subjectData.link.replace('/view?usp=sharing', '/preview').replace('/view?usp=drive_link', '/preview');
   } else if (isSharePoint) {
-    // SharePoint links often need specific parameters for embedding, 
-    // but even then they are often blocked by tenant policy.
-    // We'll try to append embed parameters if they aren't there.
-    if (!embedUrl.includes('action=embedview')) {
-      embedUrl += (embedUrl.includes('?') ? '&' : '?') + 'action=embedview';
-    }
+    // Use Office Online Viewer for SharePoint documents as requested
+    // This often works better for Word, Excel, and PowerPoint files
+    embedUrl = `https://view.officeapps.live.com/op/embed.aspx?src=${encodeURIComponent(subjectData.link)}`;
   }
 
   return (
-    <div className="flex-1 flex flex-col h-[calc(100vh-3.5rem)]">
+    <div className="flex-1 flex flex-col h-[calc(100vh-4rem)]">
       {/* Header */}
       <div className="bg-white dark:bg-slate-900 border-b border-slate-200 dark:border-slate-800 px-4 sm:px-6 lg:px-8 py-4 flex-shrink-0">
         <div className="max-w-7xl mx-auto flex flex-col sm:flex-row sm:items-center justify-between gap-4">
