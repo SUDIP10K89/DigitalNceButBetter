@@ -54,7 +54,7 @@ export default function SubjectPage({ params }: { params: Promise<{ id: string; 
   }
 
   return (
-    <div className="flex-1 flex flex-col h-[calc(100vh-3.5rem)]">
+    <div className="flex-1 flex flex-col h-[calc(100vh-4rem)]">
       {/* Header */}
       <div className="bg-white dark:bg-slate-900 border-b border-slate-200 dark:border-slate-800 px-4 sm:px-6 lg:px-8 py-4 flex-shrink-0">
         <div className="max-w-7xl mx-auto flex flex-col sm:flex-row sm:items-center justify-between gap-4">
