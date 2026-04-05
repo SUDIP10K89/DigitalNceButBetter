@@ -1,0 +1,262 @@
+[
+  {
+    "semester": "Elective I",
+    "subjects": [
+      {
+        "name": "Earth Hazard",
+        "link": "https://drive.google.com/file/d/1bsX_CI2zJxhx5-0EcttGdirPT9Duf3AU/view?usp=sharing",
+        "link_type": "google_drive"
+      },
+      {
+        "name": "Enterprise Computing",
+        "link": "https://drive.google.com/file/d/1r3aU_Y1qB_ZoPp1vfXw7udunkNT25xkN/view?usp=sharing",
+        "link_type": "google_drive"
+      },
+      {
+        "name": "Bio-Engineering",
+        "link": "https://drive.google.com/file/d/1V4XKM6A9jpXFVSENZqRy694EaPVkwU6Q/view?usp=sharing",
+        "link_type": "google_drive"
+      },
+      {
+        "name": "Rock Engineering",
+        "link": "https://drive.google.com/file/d/1hCCsAoP74zz8z-RVyK2gHf8R0wBKZ8ob/view?usp=sharing",
+        "link_type": "google_drive"
+      },
+      {
+        "name": "Structural Dynamics",
+        "link": "https://drive.google.com/file/d/1AgCxnPzp-IaEGeoHPnIz3wjD9f4J7t3O/view?usp=sharing",
+        "link_type": "google_drive"
+      },
+      {
+        "name": "Transportation planning and engineering",
+        "link": "https://drive.google.com/file/d/11N2t1sotjKnRHf8IOaFfXOzni7g_K3_w/view?usp=sharing",
+        "link_type": "google_drive"
+      },
+      {
+        "name": "Rural Electrification",
+        "link": "https://drive.google.com/file/d/14WHNJOphdQEDXx9Yi_jIu0RO-sCmb_On/view?usp=sharing",
+        "link_type": "google_drive"
+      },
+      {
+        "name": "Electrical Energy System Management",
+        "link": "https://drive.google.com/file/d/1TvD3W1r7eG_gaFlUKos2t4HLw70uyJAy/view?usp=sharing",
+        "link_type": "google_drive"
+      },
+      {
+        "name": "Advanced Java Programming",
+        "link": "https://drive.google.com/file/d/17wHAMV3ZdoQDB7iislM68GLjop1Kn1Hd/view?usp=sharing",
+        "link_type": "google_drive"
+      },
+      {
+        "name": "Data Mining",
+        "link": "https://drive.google.com/file/d/1m7mIRZys3qA6Dhex2QWh5uz3e8YsnmQf/view?usp=sharing",
+        "link_type": "google_drive"
+      },
+      {
+        "name": "Satellite Communication",
+        "link": "https://drive.google.com/file/d/10L8IMqRisJay2KdTwERpUqqDC6jhAdFT/view?usp=sharing",
+        "link_type": "google_drive"
+      },
+      {
+        "name": "Biomedical Instruction",
+        "link": "https://drive.google.com/file/d/1f5TLTG7zMak1h8hTCsCZwDDxx82Uqw_o/view?usp=sharing",
+        "link_type": "google_drive"
+      },
+      {
+        "name": "Web Technologies and Applications(BEX & BCT)",
+        "link": "https://drive.google.com/file/d/1zB-rkdPHa9-2ibXZdIrocQ5pVKIfGJRZ/view?usp=sharing",
+        "link_type": "google_drive"
+      }
+    ]
+  },
+  {
+    "semester": "Elective II",
+    "subjects": [
+      {
+        "name": "Earlhquake Resistance Design of structure",
+        "link": "https://drive.google.com/file/d/1eaqFmK7O92He3naNesiklWDVyN_hOCb2/view?usp=sharing",
+        "link_type": "google_drive"
+      },
+      {
+        "name": "Rural Road Engineering",
+        "link": "https://drive.google.com/file/d/1DooDMn3T6yamNH-1ZEWZp1cA5gbS-db5/view?usp=sharing",
+        "link_type": "google_drive"
+      },
+      {
+        "name": "Road Safety",
+        "link": "https://drive.google.com/file/d/1_43G9EFeKRrlyZmkMDQGoYmIXWrC-wxU/view?usp=sharing",
+        "link_type": "google_drive"
+      },
+      {
+        "name": "Biomedical Instrumentation",
+        "link": "https://drive.google.com/file/d/1u4ZnGCm0cWO8ogGPjCpHhIG1QQeODMN_/view?usp=sharing",
+        "link_type": "google_drive"
+      },
+      {
+        "name": "Applied Photovoltaic Engineering",
+        "link": "https://drive.google.com/file/d/1nEsD5q46YOkllL5ZPnMQL2MEaKa3sdrW/view?usp=sharing",
+        "link_type": "google_drive"
+      },
+      {
+        "name": "Big Data Technologies",
+        "link": "https://drive.google.com/file/d/1xdvi5ubbpbpq1O4jQQXLD4-CoYUfjyoh/view?usp=sharing",
+        "link_type": "google_drive"
+      },
+      {
+        "name": "Broadcast Engineering",
+        "link": "https://drive.google.com/file/d/158a9TOZgePbP7Y-IcRB8wbsGp0doukE7/view?usp=sharing",
+        "link_type": "google_drive"
+      },
+      {
+        "name": "Optical Fiber Communication",
+        "link": "https://drive.google.com/file/d/1R9X--JXQI39Ea_VViUqHUmF9LyLZ0qVQ/view?usp=sharing",
+        "link_type": "google_drive"
+      },
+      {
+        "name": "Advanced Power System Analysis",
+        "link": "https://drive.google.com/file/d/1cFaxW810B-xAPxg_WAirHcuxUTUK1O5U/view?usp=sharing",
+        "link_type": "google_drive"
+      },
+      {
+        "name": "Traffic Transportation and Modeling",
+        "link": "https://drive.google.com/file/d/1IMmbhmVgec4W9tfvd34JE78FOZswQtkK/view?usp=sharing",
+        "link_type": "google_drive"
+      },
+      {
+        "name": "Advanced Gotechnical Engineering",
+        "link": "https://drive.google.com/file/d/1aHRMpDJAQNPA_G0hiyN4z_XpynxPVbdt/view?usp=sharing",
+        "link_type": "google_drive"
+      },
+      {
+        "name": "Agile Software Development",
+        "link": "https://drive.google.com/file/d/1RnMiYl7MvF-WIUWUPFf1k99juRO4Apai/view?usp=sharing",
+        "link_type": "google_drive"
+      },
+      {
+        "name": "Networking with IPv6",
+        "link": "https://drive.google.com/file/d/1xWFK6JBnMoiQ7CsPDKY5yyj3fOq4a5oX/view?usp=sharing",
+        "link_type": "google_drive"
+      },
+      {
+        "name": "Rock Slope Engineering",
+        "link": "https://drive.google.com/file/d/1HazcQRuumbMuCEu1KS7tmVi2b6cwIMvR/view?usp=sharing",
+        "link_type": "google_drive"
+      },
+      {
+        "name": "Database Management System",
+        "link": "https://drive.google.com/file/d/1Y7ynaiYHzFDhxBLr7RTVzPCEJcGDV1Mh/view?usp=sharing",
+        "link_type": "google_drive"
+      },
+      {
+        "name": "Ground Water Engineering",
+        "link": "https://drive.google.com/file/d/1ZX16tLCsDt3r_bCo1C0YAxsCqg0X_IDi/view?usp=sharing",
+        "link_type": "google_drive"
+      },
+      {
+        "name": "Rock Mechanics",
+        "link": "https://drive.google.com/file/d/1i0ICdIdT8t7XDrz2TZcA7RQmlFOz7pFN/view?usp=sharing",
+        "link_type": "google_drive"
+      },
+      {
+        "name": "Design of Bridge",
+        "link": "https://drive.google.com/file/d/1cS0fiJbLfZY8N0phZgTF78wxKdhIsB4j/view?usp=sharing",
+        "link_type": "google_drive"
+      },
+      {
+        "name": "Hill Irrigation",
+        "link": "https://drive.google.com/file/d/1I7lkddbAVhary140yvIEfayzpHO72TMt/view?usp=sharing",
+        "link_type": "google_drive"
+      },
+      {
+        "name": "Geotechnical Earthquake Engineering",
+        "link": "https://drive.google.com/file/d/1UY1g2QhyI9dCUxzI47CqO6183-QDQhns/view?usp=sharing",
+        "link_type": "google_drive"
+      }
+    ]
+  },
+  {
+    "semester": "Elective III",
+    "subjects": [
+      {
+        "name": "Disaster Risk Management",
+        "link": "https://drive.google.com/file/d/1shlBQST1NcmXTUsYVKiWQSrz_f2D3Uji/view?usp=sharing",
+        "link_type": "google_drive"
+      },
+      {
+        "name": "Procurement Management",
+        "link": "https://drive.google.com/file/d/1J4NKoiJ1YYcjkVbGuQV3wqeH4wV93Lg_/view?usp=sharing",
+        "link_type": "google_drive"
+      },
+      {
+        "name": "Micro Hydro Power",
+        "link": "https://drive.google.com/file/d/1tFCY9XOKMMYbBBFewmBrnnYBxo93Wlys/view?usp=sharing",
+        "link_type": "google_drive"
+      },
+      {
+        "name": "Multimedia System",
+        "link": "https://drive.google.com/file/d/1IBlrX1VOcybJD5hPGF_U-e0xFVw1OGTD/view?usp=sharing",
+        "link_type": "google_drive"
+      },
+      {
+        "name": "GIS and Remote Sensing",
+        "link": "https://drive.google.com/file/d/1ZqGzT-EEcrQmEjjiZhbokktdHH3Xs0IB/view?usp=sharing",
+        "link_type": "google_drive"
+      },
+      {
+        "name": "Construction Safety Management",
+        "link": "https://drive.google.com/file/d/1HWNP5cyIymqRjBzofC44vPS8rTaswNP1/view?usp=sharing",
+        "link_type": "google_drive"
+      },
+      {
+        "name": "Environment Impact Assessment",
+        "link": "https://drive.google.com/file/d/1Aj30cnDZb0o-qCOP3cuSA9JEj6_4zj3P/view?usp=sharing",
+        "link_type": "google_drive"
+      },
+      {
+        "name": "Time Series Analysis",
+        "link": "https://drive.google.com/file/d/1Nx4LTmz6snVQezStE2laPZZ_Z4rQlqLy/view?usp=sharing",
+        "link_type": "google_drive"
+      },
+      {
+        "name": "Enterprise Application Design and Development",
+        "link": "https://drive.google.com/file/d/1gcizacBI_O3UBU_diapWWlrUmK0WSmOQ/view?usp=sharing",
+        "link_type": "google_drive"
+      },
+      {
+        "name": "Geographic Information System(GIS)",
+        "link": "https://drive.google.com/file/d/1DiZTaQEBx130Pti57uvTEWerIkUn4n4f/view?usp=sharing",
+        "link_type": "google_drive"
+      },
+      {
+        "name": "Remote Sensing",
+        "link": "https://drive.google.com/file/d/114ksUn10BWnLJniqZjrv2KIZwSbqEb3S/view?usp=sharing",
+        "link_type": "google_drive"
+      },
+      {
+        "name": "XML:Foundation Techniques and Application",
+        "link": "https://drive.google.com/file/d/1haSoOcL6C4M5-XYQfnzAxRpzWiklEfeK/view?usp=sharing",
+        "link_type": "google_drive"
+      },
+      {
+        "name": "Artificial Intelligence",
+        "link": "https://drive.google.com/file/d/1vYhV3pX3C8iyvh6c-dSl-f-AIwvtxRZV/view?usp=sharing",
+        "link_type": "google_drive"
+      },
+      {
+        "name": "Artificial Neural Network",
+        "link": "https://drive.google.com/file/d/1ulAAfq6OXVbKdCLkziLGGzwAJh5iYL5n/view?usp=sharing",
+        "link_type": "google_drive"
+      },
+      {
+        "name": "Wind Energy Conversion System",
+        "link": "https://drive.google.com/file/d/1bBByCXWMRuaRjjJqZkU0q_mQ4mGG72bM/view?usp=sharing",
+        "link_type": "google_drive"
+      },
+      {
+        "name": "Telecommunication",
+        "link": "https://drive.google.com/file/d/18pguW_t2JO2HLbdtp6ukS6zI4d4hgjkq/view?usp=sharing",
+        "link_type": "google_drive"
+      }
+    ]
+  }
+]
