@@ -7,7 +7,7 @@ import { Book, ChevronRight, Folder } from 'lucide-react';
 
 export default function SemestersPage() {
   return (
-    <div className="flex-1 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12 w-full">
+    <div className="flex-1 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8 w-full">
       <div className="mb-10">
         <h1 className="text-3xl md:text-4xl font-bold text-slate-900 dark:text-white font-display mb-4">
           Select Semester

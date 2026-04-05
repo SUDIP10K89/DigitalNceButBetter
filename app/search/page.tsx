@@ -68,7 +68,7 @@ function SearchResults() {
   const subjectResults = results.filter(r => r.type === 'subject');
 
   return (
-    <div className="flex-1 max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 py-12 w-full">
+    <div className="flex-1 max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 py-8 w-full">
       <div className="mb-10 text-center">
         <h1 className="text-3xl font-bold text-slate-900 dark:text-white font-display mb-6">
           Search Papers & Subjects

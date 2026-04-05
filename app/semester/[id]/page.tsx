@@ -43,7 +43,7 @@ export default function SemesterPage({ params }: { params: Promise<{ id: string 
   }
 
   return (
-    <div className="flex-1 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12 w-full">
+    <div className="flex-1 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8 w-full">
       <div className="mb-8">
         <Link 
           href="/semesters"
