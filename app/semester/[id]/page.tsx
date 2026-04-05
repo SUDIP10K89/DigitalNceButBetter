@@ -115,7 +115,7 @@ export default function SemesterPage({ params }: { params: Promise<{ id: string 
                   
                   <div className="mt-auto pt-4 flex items-center text-sm text-indigo-600 dark:text-indigo-400 font-medium">
                     <FileText size={16} className="mr-1.5" />
-                    View Documents
+                    View Papers
                     <ExternalLink size={14} className="ml-1 opacity-0 -translate-x-2 group-hover:opacity-100 group-hover:translate-x-0 transition-all" />
                   </div>
                 </motion.div>

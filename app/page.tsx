@@ -31,7 +31,7 @@ export default function HomePage() {
               transition={{ duration: 0.5, delay: 0.1 }}
               className="text-5xl md:text-7xl font-bold tracking-tight text-slate-900 dark:text-white mb-6 font-display"
             >
-              Digital NCE <span className="text-transparent bg-clip-text bg-gradient-to-r from-indigo-600 to-blue-500">Hub</span>
+              Better <span className="text-transparent bg-clip-text bg-gradient-to-r from-indigo-600 to-blue-500">digitalnce</span>
             </motion.h1>
             
             <motion.p
@@ -40,7 +40,7 @@ export default function HomePage() {
               transition={{ duration: 0.5, delay: 0.2 }}
               className="text-xl text-slate-600 dark:text-slate-300 mb-10 leading-relaxed"
             >
-              Engineering Notes Platform organized semester-wise for easy access. Find notes, past questions, and reference materials all in one place.
+              Engineering Question Papers Platform organized semester-wise for easy access. Find past questions and exam papers all in one place.
             </motion.p>
             
             <motion.div
@@ -61,7 +61,7 @@ export default function HomePage() {
                 className="inline-flex items-center justify-center gap-2 px-8 py-4 text-base font-medium text-slate-700 dark:text-slate-200 bg-white dark:bg-slate-800 border border-slate-200 dark:border-slate-700 hover:bg-slate-50 dark:hover:bg-slate-700 rounded-xl transition-all w-full sm:w-auto"
               >
                 <Search size={18} />
-                Search Notes
+                Search Papers
               </Link>
             </motion.div>
           </div>
@@ -73,7 +73,7 @@ export default function HomePage() {
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="text-center mb-16">
             <h2 className="text-3xl font-bold text-slate-900 dark:text-white font-display mb-4">Everything you need to excel</h2>
-            <p className="text-slate-600 dark:text-slate-400 max-w-2xl mx-auto">Designed specifically for engineering students to streamline their study process and access resources quickly.</p>
+            <p className="text-slate-600 dark:text-slate-400 max-w-2xl mx-auto">Designed specifically for engineering students to streamline their exam preparation and access past papers quickly.</p>
           </div>
 
           <div className="grid md:grid-cols-3 gap-8">
@@ -86,12 +86,12 @@ export default function HomePage() {
               {
                 icon: <Search className="h-6 w-6 text-blue-600 dark:text-blue-400" />,
                 title: 'Global Search',
-                description: 'Instantly find any document, subject, or topic across all semesters using powerful search.',
+                description: 'Instantly find any question paper, subject, or topic across all semesters using powerful search.',
               },
               {
                 icon: <FileText className="h-6 w-6 text-purple-600 dark:text-purple-400" />,
                 title: 'Built-in Viewer',
-                description: 'Read notes and documents directly in the browser without needing to download them.',
+                description: 'Read question papers directly in the browser without needing to download them.',
               },
             ].map((feature, index) => (
               <motion.div
@@ -118,10 +118,10 @@ export default function HomePage() {
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col md:flex-row justify-between items-center gap-4">
           <div className="flex items-center gap-2">
             <BookOpen className="h-5 w-5 text-indigo-600 dark:text-indigo-400" />
-            <span className="font-semibold text-slate-900 dark:text-white">Digital NCE Hub</span>
+            <span className="font-semibold text-slate-900 dark:text-white">Better digitalnce</span>
           </div>
           <p className="text-slate-500 dark:text-slate-400 text-sm">
-            © {new Date().getFullYear()} Digital NCE Hub. All rights reserved.
+            © {new Date().getFullYear()} Better digitalnce. All rights reserved.
           </p>
         </div>
       </footer>

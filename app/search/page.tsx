@@ -71,7 +71,7 @@ function SearchResults() {
     <div className="flex-1 max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 py-12 w-full">
       <div className="mb-10 text-center">
         <h1 className="text-3xl font-bold text-slate-900 dark:text-white font-display mb-6">
-          Search Notes & Subjects
+          Search Papers & Subjects
         </h1>
         
         <div className="relative max-w-2xl mx-auto">
@@ -91,7 +91,7 @@ function SearchResults() {
         <div className="text-center py-20">
           <SearchIcon className="mx-auto h-16 w-16 text-slate-200 dark:text-slate-800 mb-4" />
           <h3 className="text-xl font-medium text-slate-900 dark:text-white mb-2">Start typing to search</h3>
-          <p className="text-slate-500 dark:text-slate-400">Search across all semesters, subjects, and notes.</p>
+          <p className="text-slate-500 dark:text-slate-400">Search across all semesters, subjects, and question papers.</p>
         </div>
       ) : results.length === 0 ? (
         <div className="text-center py-20 bg-white dark:bg-slate-900 rounded-2xl border border-slate-200 dark:border-slate-800">

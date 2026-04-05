@@ -8,8 +8,8 @@ const inter = Inter({ subsets: ['latin'], variable: '--font-sans' });
 const spaceGrotesk = Space_Grotesk({ subsets: ['latin'], variable: '--font-display' });
 
 export const metadata: Metadata = {
-  title: 'Digital NCE Hub | Engineering Notes Platform',
-  description: 'Engineering Notes Platform organized semester-wise for easy access',
+  title: 'Better digitalnce | Question Papers Platform',
+  description: 'Engineering Question Papers Platform organized semester-wise for easy access',
 };
 
 export default function RootLayout({children}: {children: React.ReactNode}) {

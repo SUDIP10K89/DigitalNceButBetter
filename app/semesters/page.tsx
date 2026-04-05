@@ -13,7 +13,7 @@ export default function SemestersPage() {
           Select Semester
         </h1>
         <p className="text-slate-600 dark:text-slate-400 max-w-2xl text-lg">
-          Browse through engineering notes organized by semester. Select your current semester to view available subjects.
+          Browse through engineering question papers organized by semester. Select your current semester to view available subjects.
         </p>
       </div>
 
