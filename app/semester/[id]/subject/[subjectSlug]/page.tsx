@@ -1,27 +1,27 @@
 'use client';
 
-import { use, useState, useMemo } from 'react';
+import { useState, useMemo } from 'react';
 import Link from 'next/link';
 import { useRouter } from 'next/navigation';
 import { semestersData } from '@/lib/data';
 import { ArrowLeft, ExternalLink, FileText, AlertCircle } from 'lucide-react';
 
-export default function SubjectPage({ params }: { params: Promise<{ id: string; subjectSlug: string }> }) {
-  const resolvedParams = use(params);
+export default function SubjectPage({ params }: { params: { id: string; subjectSlug: string } }) {
   const router = useRouter();
   const [iframeError, setIframeError] = useState(false);
+  const [allowSharepointEmbed, setAllowSharepointEmbed] = useState(false);
 
   const { semesterData, subjectData } = useMemo(() => {
     const semester = semestersData.find(
-      (s) => s.semester.toLowerCase().replace(/\s+/g, '-') === resolvedParams.id
+      (s) => s.semester.toLowerCase().replace(/\s+/g, '-') === params.id
     );
     
     const subject = semester?.subjects.find(
-      (s) => encodeURIComponent(s.name.toLowerCase().replace(/\s+/g, '-')) === resolvedParams.subjectSlug
+      (s) => encodeURIComponent(s.name.toLowerCase().replace(/\s+/g, '-')) === params.subjectSlug
     );
     
     return { semesterData: semester, subjectData: subject };
-  }, [resolvedParams.id, resolvedParams.subjectSlug]);
+  }, [params.id, params.subjectSlug]);
 
   if (!semesterData || !subjectData) {
     return (
@@ -57,7 +57,7 @@ export default function SubjectPage({ params }: { params: Promise<{ id: string; 
         <div className="max-w-7xl mx-auto flex flex-col sm:flex-row sm:items-center justify-between gap-4">
           <div>
             <Link 
-              href={`/semester/${resolvedParams.id}`}
+              href={`/semester/${params.id}`}
               className="inline-flex items-center gap-1.5 text-sm font-medium text-slate-500 hover:text-slate-900 dark:text-slate-400 dark:hover:text-white transition-colors mb-2"
             >
               <ArrowLeft size={14} /> Back to {semesterData.semester}
@@ -91,7 +91,33 @@ export default function SubjectPage({ params }: { params: Promise<{ id: string; 
       {/* Viewer Area */}
       <div className="flex-1 bg-slate-100 dark:bg-slate-950 p-4 md:p-6 overflow-hidden flex flex-col">
         <div className="flex-1 w-full max-w-5xl mx-auto bg-white dark:bg-slate-900 rounded-none border border-slate-200 dark:border-slate-800 shadow-sm overflow-hidden relative flex flex-col">
-          {iframeError ? (
+          {isSharePoint && !allowSharepointEmbed ? (
+            <div className="flex-1 flex flex-col items-center justify-center p-8 text-center">
+              <AlertCircle className="h-12 w-12 text-amber-500 mb-4" />
+              <h3 className="text-lg font-medium text-slate-900 dark:text-white mb-2">SharePoint blocks embedding</h3>
+              <p className="text-slate-500 dark:text-slate-400 max-w-md mb-6">
+                Many SharePoint links send headers that prevent iframes from rendering on other sites.
+                The link still works in a new tab.
+              </p>
+              <div className="flex flex-col sm:flex-row gap-3">
+                <a
+                  href={subjectData.link}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="inline-flex items-center justify-center gap-2 px-6 py-3 text-sm font-medium text-white bg-indigo-600 hover:bg-indigo-700 rounded-none transition-colors"
+                >
+                  Open Document
+                  <ExternalLink size={16} />
+                </a>
+                <button
+                  onClick={() => setAllowSharepointEmbed(true)}
+                  className="inline-flex items-center justify-center gap-2 px-6 py-3 text-sm font-medium text-slate-700 dark:text-slate-200 bg-white dark:bg-slate-800 border border-slate-200 dark:border-slate-700 rounded-none hover:bg-slate-50 dark:hover:bg-slate-700 transition-colors"
+                >
+                  Try Embed Anyway
+                </button>
+              </div>
+            </div>
+          ) : iframeError ? (
             <div className="flex-1 flex flex-col items-center justify-center p-8 text-center">
               <AlertCircle className="h-12 w-12 text-amber-500 mb-4" />
               <h3 className="text-lg font-medium text-slate-900 dark:text-white mb-2">Unable to display document</h3>

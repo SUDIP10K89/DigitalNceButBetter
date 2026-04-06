@@ -1,22 +1,21 @@
 'use client';
 
-import { use, useState, useMemo } from 'react';
+import { useState, useMemo } from 'react';
 import Link from 'next/link';
 import { useRouter } from 'next/navigation';
 import { motion } from 'motion/react';
 import { semestersData } from '@/lib/data';
 import { ArrowLeft, BookOpen, Search, ExternalLink, FileText } from 'lucide-react';
 
-export default function SemesterPage({ params }: { params: Promise<{ id: string }> }) {
-  const resolvedParams = use(params);
+export default function SemesterPage({ params }: { params: { id: string } }) {
   const router = useRouter();
   const [searchQuery, setSearchQuery] = useState('');
 
   const semesterData = useMemo(() => {
     return semestersData.find(
-      (s) => s.semester.toLowerCase().replace(/\s+/g, '-') === resolvedParams.id
+      (s) => s.semester.toLowerCase().replace(/\s+/g, '-') === params.id
     );
-  }, [resolvedParams.id]);
+  }, [params.id]);
 
   const filteredSubjects = useMemo(() => {
     if (!semesterData) return [];
@@ -87,7 +86,7 @@ export default function SemesterPage({ params }: { params: Promise<{ id: string 
             const subjectSlug = encodeURIComponent(subject.name.toLowerCase().replace(/\s+/g, '-'));
             
             return (
-              <Link href={`/semester/${resolvedParams.id}/subject/${subjectSlug}`} key={subject.name}>
+            <Link href={`/semester/${params.id}/subject/${subjectSlug}`} key={subject.name}>
                 <motion.div
                   initial={{ opacity: 0, y: 20 }}
                   animate={{ opacity: 1, y: 0 }}

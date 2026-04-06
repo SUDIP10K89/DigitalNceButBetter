@@ -20,7 +20,12 @@ const nextConfig: NextConfig = {
     ],
   },
   // Allow dev access from LAN (prevents cross-origin dev warning).
-  allowedDevOrigins: ['http://192.168.1.65:3000', 'http://localhost:3000'],
+  allowedDevOrigins: [
+    'http://192.168.1.65',
+    'http://192.168.1.65:3000',
+    'http://localhost',
+    'http://localhost:3000',
+  ],
   output: 'standalone',
   transpilePackages: ['motion'],
   webpack: (config, {dev}) => {
