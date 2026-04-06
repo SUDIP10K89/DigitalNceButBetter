@@ -4,6 +4,7 @@ import './globals.css';
 import { ThemeProvider } from '@/components/theme-provider';
 import { Navbar } from '@/components/navbar';
 import { InstallPWA } from '@/components/install-pwa';
+import { ChatBot } from '@/components/chat-bot';
 
 const inter = Inter({ subsets: ['latin'], variable: '--font-sans' });
 const spaceGrotesk = Space_Grotesk({ subsets: ['latin'], variable: '--font-display' });
@@ -23,6 +24,7 @@ export default function RootLayout({children}: {children: React.ReactNode}) {
           <main className="pt-14 min-h-screen flex flex-col">
             {children}
           </main>
+          <ChatBot />
           <InstallPWA />
         </ThemeProvider>
       </body>

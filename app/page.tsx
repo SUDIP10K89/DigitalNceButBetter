@@ -11,7 +11,7 @@ export default function HomePage() {
       <section className="relative pt-16 pb-20 overflow-hidden">
         {/* Background decorative elements */}
         <div className="absolute inset-0 -z-10 bg-[radial-gradient(ellipse_at_top,_var(--tw-gradient-stops))] from-indigo-100 via-slate-50 to-slate-50 dark:from-indigo-900/20 dark:via-slate-950 dark:to-slate-950"></div>
-        <div className="absolute top-0 right-0 -translate-y-12 translate-x-1/3 w-[800px] h-[800px] opacity-30 dark:opacity-20 blur-[100px] bg-indigo-300 dark:bg-indigo-800 rounded-full mix-blend-multiply dark:mix-blend-screen pointer-events-none"></div>
+        <div className="absolute top-0 right-0 -translate-y-12 translate-x-1/3 w-[800px] h-[800px] opacity-30 dark:opacity-20 blur-[100px] bg-indigo-300 dark:bg-indigo-800 rounded-none mix-blend-multiply dark:mix-blend-screen pointer-events-none"></div>
         
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative">
           <div className="text-center max-w-3xl mx-auto">
@@ -19,7 +19,7 @@ export default function HomePage() {
               initial={{ opacity: 0, y: 20 }}
               animate={{ opacity: 1, y: 0 }}
               transition={{ duration: 0.5 }}
-              className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-indigo-100 dark:bg-indigo-900/50 text-indigo-700 dark:text-indigo-300 text-sm font-medium mb-6"
+              className="inline-flex items-center gap-2 px-3 py-1 rounded-none bg-indigo-100 dark:bg-indigo-900/50 text-indigo-700 dark:text-indigo-300 text-sm font-medium mb-6"
             >
               <GraduationCap size={16} />
               <span>For Engineering Students</span>
@@ -51,14 +51,14 @@ export default function HomePage() {
             >
               <Link
                 href="/semesters"
-                className="inline-flex items-center justify-center gap-2 px-8 py-4 text-base font-medium text-white bg-indigo-600 hover:bg-indigo-700 rounded-xl shadow-lg shadow-indigo-200 dark:shadow-none transition-all hover:-translate-y-0.5 w-full sm:w-auto"
+                className="inline-flex items-center justify-center gap-2 px-8 py-4 text-base font-medium text-white bg-indigo-600 hover:bg-indigo-700 rounded-none shadow-lg shadow-indigo-200 dark:shadow-none transition-all hover:-translate-y-0.5 w-full sm:w-auto"
               >
                 Get Started
                 <ArrowRight size={18} />
               </Link>
               <Link
                 href="/search"
-                className="inline-flex items-center justify-center gap-2 px-8 py-4 text-base font-medium text-slate-700 dark:text-slate-200 bg-white dark:bg-slate-800 border border-slate-200 dark:border-slate-700 hover:bg-slate-50 dark:hover:bg-slate-700 rounded-xl transition-all w-full sm:w-auto"
+                className="inline-flex items-center justify-center gap-2 px-8 py-4 text-base font-medium text-slate-700 dark:text-slate-200 bg-white dark:bg-slate-800 border border-slate-200 dark:border-slate-700 hover:bg-slate-50 dark:hover:bg-slate-700 rounded-none transition-all w-full sm:w-auto"
               >
                 <Search size={18} />
                 Search Papers
@@ -100,9 +100,9 @@ export default function HomePage() {
                 whileInView={{ opacity: 1, y: 0 }}
                 viewport={{ once: true }}
                 transition={{ duration: 0.5, delay: index * 0.1 }}
-                className="bg-slate-50 dark:bg-slate-800/50 rounded-2xl p-8 border border-slate-100 dark:border-slate-800 hover:shadow-md transition-shadow"
+                className="bg-slate-50 dark:bg-slate-800/50 rounded-none p-8 border border-slate-100 dark:border-slate-800 hover:shadow-md transition-shadow"
               >
-                <div className="w-12 h-12 rounded-xl bg-white dark:bg-slate-800 shadow-sm flex items-center justify-center mb-6">
+                <div className="w-12 h-12 rounded-none bg-white dark:bg-slate-800 shadow-sm flex items-center justify-center mb-6">
                   {feature.icon}
                 </div>
                 <h3 className="text-xl font-semibold text-slate-900 dark:text-white mb-3">{feature.title}</h3>

@@ -70,7 +70,7 @@ export default function SubjectPage({ params }: { params: Promise<{ id: string; 
           
           <div className="flex items-center gap-3">
             {isSharePoint && !iframeError && (
-              <span className="hidden lg:inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full bg-amber-50 dark:bg-amber-900/30 text-amber-700 dark:text-amber-400 text-xs font-medium border border-amber-100 dark:border-amber-800">
+              <span className="hidden lg:inline-flex items-center gap-1.5 px-3 py-1.5 rounded-none bg-amber-50 dark:bg-amber-900/30 text-amber-700 dark:text-amber-400 text-xs font-medium border border-amber-100 dark:border-amber-800">
                 <AlertCircle size={14} />
                 SharePoint may block embedding
               </span>
@@ -79,7 +79,7 @@ export default function SubjectPage({ params }: { params: Promise<{ id: string; 
               href={subjectData.link}
               target="_blank"
               rel="noopener noreferrer"
-              className="inline-flex items-center justify-center gap-2 px-4 py-2 text-sm font-medium text-white bg-indigo-600 hover:bg-indigo-700 rounded-lg transition-colors whitespace-nowrap"
+              className="inline-flex items-center justify-center gap-2 px-4 py-2 text-sm font-medium text-white bg-indigo-600 hover:bg-indigo-700 rounded-none transition-colors whitespace-nowrap"
             >
               Open in New Tab
               <ExternalLink size={16} />
@@ -90,7 +90,7 @@ export default function SubjectPage({ params }: { params: Promise<{ id: string; 
 
       {/* Viewer Area */}
       <div className="flex-1 bg-slate-100 dark:bg-slate-950 p-4 md:p-6 overflow-hidden flex flex-col">
-        <div className="flex-1 w-full max-w-5xl mx-auto bg-white dark:bg-slate-900 rounded-xl border border-slate-200 dark:border-slate-800 shadow-sm overflow-hidden relative flex flex-col">
+        <div className="flex-1 w-full max-w-5xl mx-auto bg-white dark:bg-slate-900 rounded-none border border-slate-200 dark:border-slate-800 shadow-sm overflow-hidden relative flex flex-col">
           {iframeError ? (
             <div className="flex-1 flex flex-col items-center justify-center p-8 text-center">
               <AlertCircle className="h-12 w-12 text-amber-500 mb-4" />
@@ -102,7 +102,7 @@ export default function SubjectPage({ params }: { params: Promise<{ id: string; 
                 href={subjectData.link}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="inline-flex items-center justify-center gap-2 px-6 py-3 text-sm font-medium text-white bg-indigo-600 hover:bg-indigo-700 rounded-lg transition-colors"
+                className="inline-flex items-center justify-center gap-2 px-6 py-3 text-sm font-medium text-white bg-indigo-600 hover:bg-indigo-700 rounded-none transition-colors"
               >
                 Open Document
                 <ExternalLink size={16} />
@@ -121,7 +121,7 @@ export default function SubjectPage({ params }: { params: Promise<{ id: string; 
               <div className="absolute bottom-4 right-4 z-10">
                 <button
                   onClick={() => setIframeError(true)}
-                  className="px-3 py-1.5 bg-white/90 dark:bg-slate-800/90 backdrop-blur shadow-sm border border-slate-200 dark:border-slate-700 rounded-lg text-xs font-medium text-slate-600 dark:text-slate-300 hover:bg-white dark:hover:bg-slate-800 transition-all"
+                  className="px-3 py-1.5 bg-white/90 dark:bg-slate-800/90 backdrop-blur shadow-sm border border-slate-200 dark:border-slate-700 rounded-none text-xs font-medium text-slate-600 dark:text-slate-300 hover:bg-white dark:hover:bg-slate-800 transition-all"
                 >
                   Not loading? Click here
                 </button>

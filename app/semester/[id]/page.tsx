@@ -69,14 +69,14 @@ export default function SemesterPage({ params }: { params: Promise<{ id: string 
               placeholder="Filter subjects..."
               value={searchQuery}
               onChange={(e) => setSearchQuery(e.target.value)}
-              className="w-full pl-9 pr-4 py-2.5 rounded-xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 focus:border-indigo-500 focus:ring-2 focus:ring-indigo-200 dark:focus:ring-indigo-900 text-sm outline-none text-slate-900 dark:text-white shadow-sm transition-all"
+              className="w-full pl-9 pr-4 py-2.5 rounded-none bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 focus:border-indigo-500 focus:ring-2 focus:ring-indigo-200 dark:focus:ring-indigo-900 text-sm outline-none text-slate-900 dark:text-white shadow-sm transition-all"
             />
           </div>
         </div>
       </div>
 
       {filteredSubjects.length === 0 ? (
-        <div className="text-center py-20 bg-white dark:bg-slate-900 rounded-2xl border border-slate-200 dark:border-slate-800">
+        <div className="text-center py-20 bg-white dark:bg-slate-900 rounded-none border border-slate-200 dark:border-slate-800">
           <BookOpen className="mx-auto h-12 w-12 text-slate-300 dark:text-slate-600 mb-4" />
           <h3 className="text-lg font-medium text-slate-900 dark:text-white mb-1">No subjects found</h3>
           <p className="text-slate-500 dark:text-slate-400">Try adjusting your search query.</p>
@@ -92,18 +92,18 @@ export default function SemesterPage({ params }: { params: Promise<{ id: string 
                   initial={{ opacity: 0, y: 20 }}
                   animate={{ opacity: 1, y: 0 }}
                   transition={{ duration: 0.3, delay: index * 0.05 }}
-                  className="group bg-white dark:bg-slate-900 rounded-2xl p-6 border border-slate-200 dark:border-slate-800 hover:border-indigo-500 dark:hover:border-indigo-500 hover:shadow-md transition-all h-full flex flex-col"
+                  className="group bg-white dark:bg-slate-900 rounded-none p-6 border border-slate-200 dark:border-slate-800 hover:border-indigo-500 dark:hover:border-indigo-500 hover:shadow-md transition-all h-full flex flex-col"
                 >
                   <div className="flex items-start justify-between mb-4">
-                    <div className="p-3 bg-indigo-50 dark:bg-indigo-900/30 text-indigo-600 dark:text-indigo-400 rounded-lg group-hover:bg-indigo-600 group-hover:text-white transition-colors">
+                    <div className="p-3 bg-indigo-50 dark:bg-indigo-900/30 text-indigo-600 dark:text-indigo-400 rounded-none group-hover:bg-indigo-600 group-hover:text-white transition-colors">
                       <BookOpen size={20} />
                     </div>
                     {subject.link_type === 'google_drive' ? (
-                      <span className="text-xs font-medium px-2 py-1 bg-blue-50 dark:bg-blue-900/30 text-blue-600 dark:text-blue-400 rounded-md flex items-center gap-1">
+                      <span className="text-xs font-medium px-2 py-1 bg-blue-50 dark:bg-blue-900/30 text-blue-600 dark:text-blue-400 rounded-none flex items-center gap-1">
                         Drive
                       </span>
                     ) : (
-                      <span className="text-xs font-medium px-2 py-1 bg-teal-50 dark:bg-teal-900/30 text-teal-600 dark:text-teal-400 rounded-md flex items-center gap-1">
+                      <span className="text-xs font-medium px-2 py-1 bg-teal-50 dark:bg-teal-900/30 text-teal-600 dark:text-teal-400 rounded-none flex items-center gap-1">
                         SharePoint
                       </span>
                     )}

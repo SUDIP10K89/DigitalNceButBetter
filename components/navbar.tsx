@@ -47,7 +47,7 @@ export function Navbar() {
         <div className="flex justify-between items-center h-14">
           {/* Logo */}
           <Link href="/" className="flex items-center gap-2 group">
-            <div className="bg-indigo-600 text-white p-1.5 rounded-lg group-hover:bg-indigo-700 transition-colors">
+            <div className="bg-indigo-600 text-white p-1.5 rounded-none group-hover:bg-indigo-700 transition-colors">
               <BookOpen size={24} />
             </div>
             <span className="font-bold text-xl tracking-tight text-slate-900 dark:text-white">
@@ -81,7 +81,7 @@ export function Navbar() {
                   placeholder="Search papers..."
                   value={searchQuery}
                   onChange={(e) => setSearchQuery(e.target.value)}
-                  className="w-64 pl-9 pr-4 py-2 rounded-full bg-slate-100 dark:bg-slate-800 border-transparent focus:bg-white dark:focus:bg-slate-900 focus:border-indigo-500 focus:ring-2 focus:ring-indigo-200 dark:focus:ring-indigo-900 text-sm transition-all outline-none text-slate-900 dark:text-white"
+                  className="w-64 pl-9 pr-4 py-2 rounded-none bg-slate-100 dark:bg-slate-800 border-transparent focus:bg-white dark:focus:bg-slate-900 focus:border-indigo-500 focus:ring-2 focus:ring-indigo-200 dark:focus:ring-indigo-900 text-sm transition-all outline-none text-slate-900 dark:text-white"
                   suppressHydrationWarning
                 />
               </form>
@@ -119,7 +119,7 @@ export function Navbar() {
                   placeholder="Search papers, subjects..."
                   value={searchQuery}
                   onChange={(e) => setSearchQuery(e.target.value)}
-                  className="w-full pl-9 pr-4 py-2 rounded-lg bg-slate-100 dark:bg-slate-800 border-transparent focus:bg-white dark:focus:bg-slate-900 focus:border-indigo-500 focus:ring-2 focus:ring-indigo-200 text-sm outline-none text-slate-900 dark:text-white"
+                  className="w-full pl-9 pr-4 py-2 rounded-none bg-slate-100 dark:bg-slate-800 border-transparent focus:bg-white dark:focus:bg-slate-900 focus:border-indigo-500 focus:ring-2 focus:ring-indigo-200 text-sm outline-none text-slate-900 dark:text-white"
                   suppressHydrationWarning
                 />
               </form>
@@ -129,7 +129,7 @@ export function Navbar() {
                     key={link.name}
                     href={link.href}
                     onClick={() => setIsMobileMenuOpen(false)}
-                    className={`px-3 py-2 rounded-md text-base font-medium ${
+                    className={`px-3 py-2 rounded-none text-base font-medium ${
                       pathname === link.href
                         ? 'bg-indigo-50 dark:bg-indigo-900/30 text-indigo-600 dark:text-indigo-400'
                         : 'text-slate-600 dark:text-slate-300 hover:bg-slate-50 dark:hover:bg-slate-800'

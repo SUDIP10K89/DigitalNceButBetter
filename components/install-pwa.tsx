@@ -18,9 +18,12 @@ export function InstallPWA() {
     }
 
     // Check if already installed
-    if (window.matchMedia('(display-mode: standalone)').matches) {
-      setIsInstalled(true);
-    }
+    const checkInstalled = () => {
+      if (window.matchMedia('(display-mode: standalone)').matches) {
+        setIsInstalled(true);
+      }
+    };
+    checkInstalled();
 
     const handleBeforeInstallPrompt = (e: Event) => {
       // Prevent the mini-infobar from appearing on mobile
@@ -85,11 +88,11 @@ export function InstallPWA() {
           initial={{ opacity: 0, scale: 0.95, y: 20 }}
           animate={{ opacity: 1, scale: 1, y: 0 }}
           exit={{ opacity: 0, scale: 0.95, y: 20 }}
-          className="bg-white dark:bg-slate-900 w-full max-w-md rounded-2xl shadow-2xl border border-slate-200 dark:border-slate-800 overflow-hidden"
+          className="bg-white dark:bg-slate-900 w-full max-w-md rounded-none shadow-2xl border border-slate-200 dark:border-slate-800 overflow-hidden"
         >
           <div className="p-6">
             <div className="flex justify-between items-start mb-4">
-              <div className="bg-indigo-100 dark:bg-indigo-900/50 p-3 rounded-xl text-indigo-600 dark:text-indigo-400">
+              <div className="bg-indigo-100 dark:bg-indigo-900/50 p-3 rounded-none text-indigo-600 dark:text-indigo-400">
                 <Download size={24} />
               </div>
               <button 
@@ -108,11 +111,11 @@ export function InstallPWA() {
             </p>
 
             <div className="grid grid-cols-2 gap-4 mb-6">
-              <div className="flex items-center gap-3 p-3 rounded-lg bg-slate-50 dark:bg-slate-800/50 border border-slate-100 dark:border-slate-800">
+              <div className="flex items-center gap-3 p-3 rounded-none bg-slate-50 dark:bg-slate-800/50 border border-slate-100 dark:border-slate-800">
                 <Smartphone size={18} className="text-slate-500" />
                 <span className="text-sm font-medium text-slate-700 dark:text-slate-300">Mobile Ready</span>
               </div>
-              <div className="flex items-center gap-3 p-3 rounded-lg bg-slate-50 dark:bg-slate-800/50 border border-slate-100 dark:border-slate-800">
+              <div className="flex items-center gap-3 p-3 rounded-none bg-slate-50 dark:bg-slate-800/50 border border-slate-100 dark:border-slate-800">
                 <Monitor size={18} className="text-slate-500" />
                 <span className="text-sm font-medium text-slate-700 dark:text-slate-300">Desktop App</span>
               </div>
@@ -121,13 +124,13 @@ export function InstallPWA() {
             <div className="flex flex-col sm:flex-row gap-3">
               <button
                 onClick={handleInstallClick}
-                className="flex-1 bg-indigo-600 hover:bg-indigo-700 text-white font-semibold py-3 px-6 rounded-xl transition-all shadow-lg shadow-indigo-200 dark:shadow-none"
+                className="flex-1 bg-indigo-600 hover:bg-indigo-700 text-white font-semibold py-3 px-6 rounded-none transition-all shadow-lg shadow-indigo-200 dark:shadow-none"
               >
                 Install Now
               </button>
               <button
                 onClick={handleCancelClick}
-                className="flex-1 bg-slate-100 dark:bg-slate-800 hover:bg-slate-200 dark:hover:bg-slate-700 text-slate-700 dark:text-slate-200 font-semibold py-3 px-6 rounded-xl transition-all"
+                className="flex-1 bg-slate-100 dark:bg-slate-800 hover:bg-slate-200 dark:hover:bg-slate-700 text-slate-700 dark:text-slate-200 font-semibold py-3 px-6 rounded-none transition-all"
               >
                 Maybe Later
               </button>
