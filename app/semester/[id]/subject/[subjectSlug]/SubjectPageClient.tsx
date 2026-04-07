@@ -57,9 +57,10 @@ export default function SubjectPageClient({
   } else if (isSharePoint) {
     // Use Office Online Viewer for SharePoint documents as requested
     // This often works better for Word, Excel, and PowerPoint files
-    embedUrl = `https://view.officeapps.live.com/op/embed.aspx?src=${encodeURIComponent(
-      subjectData.link
-    )}`;
+    // embedUrl = `https://view.officeapps.live.com/op/embed.aspx?src=${encodeURIComponent(
+    //   subjectData.link
+    // )}`;
+    embedUrl = subjectData.link
   }
 
   return (
@@ -81,12 +82,6 @@ export default function SubjectPageClient({
           </div>
 
           <div className="flex items-center gap-3">
-            {isSharePoint && !iframeError && (
-              <span className="hidden lg:inline-flex items-center gap-1.5 px-3 py-1.5 rounded-none bg-amber-50 dark:bg-amber-900/30 text-amber-700 dark:text-amber-400 text-xs font-medium border border-amber-100 dark:border-amber-800">
-                <AlertCircle size={14} />
-                SharePoint may block embedding
-              </span>
-            )}
             <a
               href={subjectData.link}
               target="_blank"
