@@ -44,39 +44,42 @@ export default function SemesterPageClient({ id }: { id: string }) {
   }
 
   return (
-    <div className="flex-1 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8 w-full">
-      <div className="mb-8">
-        <Link
-          href="/semesters"
-          className="inline-flex items-center gap-2 text-sm font-medium text-slate-500 hover:text-slate-900 dark:text-slate-400 dark:hover:text-white transition-colors mb-6"
-        >
-          <ArrowLeft size={16} /> Back to Semesters
-        </Link>
+    <div className="flex-1 flex flex-col w-full">
+      <div className="bg-white dark:bg-slate-900 border-b border-slate-200 dark:border-slate-800 h-12 flex items-center flex-shrink-0 w-full">
+        <div className="max-w-7xl mx-auto w-full flex items-center gap-3 px-4 sm:px-6 lg:px-8">
+          <Link
+            href="/semesters"
+            className="inline-flex items-center justify-center h-9 w-9 border border-slate-200 dark:border-slate-700 rounded-none text-slate-500 hover:text-slate-900 dark:text-slate-300 dark:hover:text-white hover:bg-slate-50 dark:hover:bg-slate-800 transition-colors flex-shrink-0"
+            aria-label="Back to Semesters"
+            title="Back to Semesters"
+          >
+            <ArrowLeft size={16} />
+          </Link>
 
-        <div className="flex flex-col md:flex-row md:items-end justify-between gap-6">
-          <div>
-            <h1 className="text-3xl md:text-4xl font-bold text-slate-900 dark:text-white font-display mb-2">
+          <div className="min-w-0 flex-1 flex items-center gap-2">
+            <h1 className="text-sm sm:text-base font-semibold text-slate-900 dark:text-white truncate">
               {semesterData.semester}
             </h1>
-            <p className="text-slate-600 dark:text-slate-400 text-lg">
-              {semesterData.subjects.length} subjects available
-            </p>
+            <span className="hidden sm:inline-flex text-xs font-medium px-2 py-1 border border-slate-200 dark:border-slate-700 text-slate-500 dark:text-slate-400 rounded-none">
+              {semesterData.subjects.length} subjects
+            </span>
           </div>
 
-          <div className="relative w-full md:w-72">
+          <div className="relative w-36 sm:w-56">
             <Search className="absolute left-3 top-1/2 -translate-y-1/2 text-slate-400 h-4 w-4" />
             <input
               type="text"
-              placeholder="Filter subjects..."
+              placeholder="Filter..."
               value={searchQuery}
               onChange={(e) => setSearchQuery(e.target.value)}
-              className="w-full pl-9 pr-4 py-2.5 rounded-none bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 focus:border-indigo-500 focus:ring-2 focus:ring-indigo-200 dark:focus:ring-indigo-900 text-sm outline-none text-slate-900 dark:text-white shadow-sm transition-all"
+              className="w-full h-9 pl-9 pr-3 rounded-none bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 focus:border-indigo-500 focus:ring-2 focus:ring-indigo-200 dark:focus:ring-indigo-900 text-sm outline-none text-slate-900 dark:text-white shadow-sm transition-all"
             />
           </div>
         </div>
       </div>
 
-      {filteredSubjects.length === 0 ? (
+      <div className="flex-1 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-6 w-full">
+        {filteredSubjects.length === 0 ? (
         <div className="text-center py-20 bg-white dark:bg-slate-900 rounded-none border border-slate-200 dark:border-slate-800">
           <BookOpen className="mx-auto h-12 w-12 text-slate-300 dark:text-slate-600 mb-4" />
           <h3 className="text-lg font-medium text-slate-900 dark:text-white mb-1">
@@ -86,7 +89,7 @@ export default function SemesterPageClient({ id }: { id: string }) {
             Try adjusting your search query.
           </p>
         </div>
-      ) : (
+        ) : (
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
           {filteredSubjects.map((subject, index) => {
             const subjectSlug = encodeURIComponent(
@@ -133,7 +136,8 @@ export default function SemesterPageClient({ id }: { id: string }) {
             );
           })}
         </div>
-      )}
+        )}
+      </div>
     </div>
   );
 }

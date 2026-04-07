@@ -4,7 +4,7 @@ import { useMemo, useState } from 'react';
 import Link from 'next/link';
 import { useRouter } from 'next/navigation';
 import { semestersData } from '@/lib/data';
-import { AlertCircle, ArrowLeft, ExternalLink, FileText } from 'lucide-react';
+import { AlertCircle, ArrowLeft, Download, ExternalLink, FileText } from 'lucide-react';
 
 export default function SubjectPageClient({
   id,
@@ -45,6 +45,24 @@ export default function SubjectPageClient({
     );
   }
 
+  const handleDownload = async () => {
+    try {
+      const response = await fetch(subjectData.link);
+      const blob = await response.blob();
+      const url = window.URL.createObjectURL(blob);
+      const a = document.createElement('a');
+      a.href = url;
+      a.download = subjectData.name;
+      document.body.appendChild(a);
+      a.click();
+      window.URL.revokeObjectURL(url);
+      document.body.removeChild(a);
+    } catch (error) {
+      // Fallback: open in new tab if CORS prevents download
+      window.open(subjectData.link, '_blank');
+    }
+  };
+
   // Determine the best way to embed based on link type
   const isSharePoint = subjectData.link_type === 'sharepoint';
   let embedUrl = subjectData.link;
@@ -66,38 +84,51 @@ export default function SubjectPageClient({
   return (
     <div className="flex-1 flex flex-col h-[calc(100vh-4rem)]">
       {/* Header */}
-      <div className="bg-white dark:bg-slate-900 border-b border-slate-200 dark:border-slate-800 px-4 sm:px-6 lg:px-8 py-4 flex-shrink-0">
-        <div className="max-w-7xl mx-auto flex flex-col sm:flex-row sm:items-center justify-between gap-4">
-          <div>
-            <Link
-              href={`/semester/${id}`}
-              className="inline-flex items-center gap-1.5 text-sm font-medium text-slate-500 hover:text-slate-900 dark:text-slate-400 dark:hover:text-white transition-colors mb-2"
-            >
-              <ArrowLeft size={14} /> Back to {semesterData.semester}
-            </Link>
-            <h1 className="text-xl md:text-2xl font-bold text-slate-900 dark:text-white flex items-center gap-2">
-              <FileText className="text-indigo-600 dark:text-indigo-400" size={24} />
+      <div className="bg-white dark:bg-slate-900 border-b border-slate-200 dark:border-slate-800 px-2 sm:px-3 lg:px-4 h-12 flex items-center flex-shrink-0 w-full">
+        <div className="max-w-7xl mx-auto w-full flex items-center gap-3 px-4 sm:px-6 lg:px-8">
+          <Link
+            href={`/semester/${id}`}
+            className="inline-flex items-center justify-center h-9 w-9 border border-slate-200 dark:border-slate-700 rounded-none text-slate-500 hover:text-slate-900 dark:text-slate-300 dark:hover:text-white hover:bg-slate-50 dark:hover:bg-slate-800 transition-colors flex-shrink-0"
+            aria-label={`Back to ${semesterData.semester}`}
+            title={`Back to ${semesterData.semester}`}
+          >
+            <ArrowLeft size={16} />
+          </Link>
+
+          <div className="flex items-center gap-2 min-w-0 flex-1">
+            <h1 className="text-sm sm:text-base font-semibold text-slate-900 dark:text-white truncate">
               {subjectData.name}
             </h1>
           </div>
 
-          <div className="flex items-center gap-3">
+          <div className="flex items-center gap-2 flex-shrink-0">
+            <button
+              onClick={handleDownload}
+              className="inline-flex items-center justify-center h-9 w-9 sm:h-auto sm:w-auto sm:px-3 sm:py-2 text-sm font-medium text-slate-700 dark:text-slate-200 bg-white dark:bg-slate-800 border border-slate-200 dark:border-slate-700 hover:bg-slate-50 dark:hover:bg-slate-700 rounded-none transition-colors whitespace-nowrap"
+              aria-label="Download"
+              title="Download"
+            >
+              <Download size={16} />
+              <span className="hidden sm:inline">Download</span>
+            </button>
             <a
               href={subjectData.link}
               target="_blank"
               rel="noopener noreferrer"
-              className="inline-flex items-center justify-center gap-2 px-4 py-2 text-sm font-medium text-white bg-indigo-600 hover:bg-indigo-700 rounded-none transition-colors whitespace-nowrap"
+              className="inline-flex items-center justify-center h-9 w-9 sm:h-auto sm:w-auto sm:px-3 sm:py-2 text-sm font-medium text-white bg-indigo-600 hover:bg-indigo-700 rounded-none transition-colors whitespace-nowrap"
+              aria-label="Open in new tab"
+              title="Open in new tab"
             >
-              Open in New Tab
               <ExternalLink size={16} />
+              <span className="hidden sm:inline">Open</span>
             </a>
           </div>
         </div>
       </div>
-
+{/* max-w-7xl mx-auto w-full flex items-center gap-3 px-4 sm:px-6 lg:px-8 */}
       {/* Viewer Area */}
-      <div className="flex-1 bg-slate-100 dark:bg-slate-950 p-4 md:p-6 overflow-hidden flex flex-col">
-        <div className="flex-1 w-full max-w-5xl mx-auto bg-white dark:bg-slate-900 rounded-none border border-slate-200 dark:border-slate-800 shadow-sm overflow-hidden relative flex flex-col">
+      <div className="flex-1 bg-slate-100 dark:bg-slate-950 p-0 overflow-hidden flex flex-col ">
+        <div className="flex-1 w-full max-w-5xl mx-auto bg-white dark:bg-slate-900 rounded-none border border-slate-200 dark:border-slate-800 shadow-sm overflow-hidden relative flex flex-col ">
           {isSharePoint && !allowSharepointEmbed ? (
             <div className="flex-1 flex flex-col items-center justify-center p-8 text-center">
               <AlertCircle className="h-12 w-12 text-amber-500 mb-4" />
