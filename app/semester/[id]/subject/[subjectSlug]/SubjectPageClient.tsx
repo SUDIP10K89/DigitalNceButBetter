@@ -45,22 +45,34 @@ export default function SubjectPageClient({
     );
   }
 
-  const handleDownload = async () => {
-    try {
-      const response = await fetch(subjectData.link);
-      const blob = await response.blob();
-      const url = window.URL.createObjectURL(blob);
-      const a = document.createElement('a');
-      a.href = url;
-      a.download = subjectData.name;
-      document.body.appendChild(a);
-      a.click();
-      window.URL.revokeObjectURL(url);
-      document.body.removeChild(a);
-    } catch (error) {
-      // Fallback: open in new tab if CORS prevents download
-      window.open(subjectData.link, '_blank');
+  const getDownloadUrl = (link: string, linkType: string) => {
+    if (linkType === 'google_drive') {
+      const idFromPath = link.match(/\/d\/([^/]+)\//)?.[1];
+      const idFromQuery = link.match(/[?&]id=([^&]+)/)?.[1];
+      const fileId = idFromPath || idFromQuery;
+      return fileId
+        ? `https://drive.google.com/uc?export=download&id=${fileId}`
+        : link;
     }
+
+    if (linkType === 'sharepoint') {
+      return link.includes('?') ? `${link}&download=1` : `${link}?download=1`;
+    }
+
+    return link;
+  };
+
+  const downloadUrl = getDownloadUrl(subjectData.link, subjectData.link_type);
+
+  const handleDownload = () => {
+    const a = document.createElement('a');
+    a.href = downloadUrl;
+    a.download = subjectData.name;
+    a.rel = 'noopener noreferrer';
+    a.target = '_blank';
+    document.body.appendChild(a);
+    a.click();
+    document.body.removeChild(a);
   };
 
   // Determine the best way to embed based on link type
