@@ -3,9 +3,10 @@
 import Link from 'next/link';
 import { usePathname, useRouter } from 'next/navigation';
 import { useState, useEffect } from 'react';
-import { Search, Menu, X, BookOpen } from 'lucide-react';
+import { Search, Menu, X, BookOpen, Download } from 'lucide-react';
 import { motion, AnimatePresence } from 'motion/react';
 import { ThemeToggle } from '@/components/theme-toggle';
+import { useInstallPWA } from '@/hooks/useInstallPWA';
 
 export function Navbar() {
   const [isScrolled, setIsScrolled] = useState(false);
@@ -13,6 +14,7 @@ export function Navbar() {
   const [searchQuery, setSearchQuery] = useState('');
   const pathname = usePathname();
   const router = useRouter();
+  const { canInstall, install } = useInstallPWA();
 
   useEffect(() => {
     const handleScroll = () => {
@@ -86,11 +88,29 @@ export function Navbar() {
                 />
               </form>
               <ThemeToggle />
+              {canInstall && (
+                <button
+                  onClick={install}
+                  className="flex items-center gap-2 px-3 py-1.5 bg-indigo-600 hover:bg-indigo-700 text-white text-sm font-medium rounded-none transition-colors"
+                >
+                  <Download size={16} />
+                  Install App
+                </button>
+              )}
             </div>
           </nav>
 
           {/* Mobile Menu Button */}
           <div className="flex items-center gap-4 md:hidden">
+            {canInstall && (
+              <button
+                onClick={install}
+                className="p-2 text-indigo-600 dark:text-indigo-400"
+                title="Install App"
+              >
+                <Download size={20} />
+              </button>
+            )}
             <ThemeToggle />
             <button
               onClick={() => setIsMobileMenuOpen(!isMobileMenuOpen)}

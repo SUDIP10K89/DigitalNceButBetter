@@ -3,83 +3,34 @@
 import { useState, useEffect } from 'react';
 import { motion, AnimatePresence } from 'motion/react';
 import { Download, X, Smartphone, Monitor } from 'lucide-react';
+import { useInstallPWA } from '@/hooks/useInstallPWA';
 
 export function InstallPWA() {
-  const [deferredPrompt, setDeferredPrompt] = useState<any>(null);
   const [showModal, setShowModal] = useState(false);
-  const [isInstalled, setIsInstalled] = useState(false);
+  const { canInstall, install } = useInstallPWA();
 
   useEffect(() => {
-    // Register service worker
-    if ('serviceWorker' in navigator) {
-      navigator.serviceWorker.register('/sw.js')
-        .then((registration) => console.log('SW registered:', registration))
-        .catch((error) => console.log('SW registration failed:', error));
+    const hasSeenPrompt = localStorage.getItem('pwa-prompt-seen');
+    if (canInstall && !hasSeenPrompt) {
+      const timer = setTimeout(() => {
+        setShowModal(true);
+      }, 3000);
+      return () => clearTimeout(timer);
     }
-
-    // Check if already installed
-    const checkInstalled = () => {
-      if (window.matchMedia('(display-mode: standalone)').matches) {
-        setIsInstalled(true);
-      }
-    };
-    checkInstalled();
-
-    const handleBeforeInstallPrompt = (e: Event) => {
-      // Prevent the mini-infobar from appearing on mobile
-      e.preventDefault();
-      // Stash the event so it can be triggered later.
-      setDeferredPrompt(e);
-      
-      // Show the modal after a short delay if not already installed
-      const hasSeenPrompt = localStorage.getItem('pwa-prompt-seen');
-      if (!hasSeenPrompt) {
-        const timer = setTimeout(() => {
-          setShowModal(true);
-        }, 3000);
-        return () => clearTimeout(timer);
-      }
-    };
-
-    window.addEventListener('beforeinstallprompt', handleBeforeInstallPrompt);
-
-    window.addEventListener('appinstalled', () => {
-      setIsInstalled(true);
-      setShowModal(false);
-      setDeferredPrompt(null);
-      console.log('PWA was installed');
-    });
-
-    return () => {
-      window.removeEventListener('beforeinstallprompt', handleBeforeInstallPrompt);
-    };
-  }, []);
+  }, [canInstall]);
 
   const handleInstallClick = async () => {
-    if (!deferredPrompt) return;
-
-    // Show the install prompt
-    deferredPrompt.prompt();
-
-    // Wait for the user to respond to the prompt
-    const { outcome } = await deferredPrompt.userChoice;
-    console.log(`User response to the install prompt: ${outcome}`);
-
-    // We've used the prompt, and can't use it again, throw it away
-    setDeferredPrompt(null);
+    await install();
     setShowModal(false);
     localStorage.setItem('pwa-prompt-seen', 'true');
   };
 
   const handleCancelClick = () => {
     setShowModal(false);
-    // Mark as seen so we don't annoy the user every time, 
-    // but maybe we want to show it again later? 
-    // For now, let's just hide it for this session.
     localStorage.setItem('pwa-prompt-seen', 'true');
   };
 
-  if (isInstalled || !showModal || !deferredPrompt) return null;
+  if (!showModal || !canInstall) return null;
 
   return (
     <AnimatePresence>
