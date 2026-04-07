@@ -8,6 +8,10 @@ export const metadata: Metadata = {
   title: 'Better digitalnce | Question Papers Platform',
   description: 'Engineering Question Papers Platform organized semester-wise for easy access',
   manifest: '/manifest.json',
+  icons: {
+    icon: '/favicon.ico', 
+    apple: '/apple-icon.png', 
+  },
 };
 
 export default function RootLayout({children}: {children: React.ReactNode}) {
