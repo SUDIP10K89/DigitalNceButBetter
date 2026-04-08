@@ -16,6 +16,7 @@ export default function SubjectPageClient({
   const router = useRouter();
   const [iframeError, setIframeError] = useState(false);
   const [allowSharepointEmbed, setAllowSharepointEmbed] = useState(false);
+  const [isDownloading, setIsDownloading] = useState(false);
 
   const { semesterData, subjectData } = useMemo(() => {
     const semester = semestersData.find(
@@ -45,34 +46,68 @@ export default function SubjectPageClient({
     );
   }
 
-  const getDownloadUrl = (link: string, linkType: string) => {
-    if (linkType === 'google_drive') {
-      const idFromPath = link.match(/\/d\/([^/]+)\//)?.[1];
-      const idFromQuery = link.match(/[?&]id=([^&]+)/)?.[1];
-      const fileId = idFromPath || idFromQuery;
-      return fileId
-        ? `https://drive.google.com/uc?export=download&id=${fileId}`
-        : link;
-    }
-
-    if (linkType === 'sharepoint') {
-      return link.includes('?') ? `${link}&download=1` : `${link}?download=1`;
-    }
-
-    return link;
+  const getGoogleFileId = (link: string) => {
+    const idFromPath = link.match(/\/d\/([^/]+)\//)?.[1];
+    const idFromQuery = link.match(/[?&]id=([^&]+)/)?.[1];
+    return idFromPath || idFromQuery || null;
   };
 
-  const downloadUrl = getDownloadUrl(subjectData.link, subjectData.link_type);
+  const getSharepointDownloadUrl = (link: string) => {
+    return link.includes('?') ? `${link}&download=1` : `${link}?download=1`;
+  };
 
-  const handleDownload = () => {
-    const a = document.createElement('a');
-    a.href = downloadUrl;
-    a.download = subjectData.name;
-    a.rel = 'noopener noreferrer';
-    a.target = '_blank';
-    document.body.appendChild(a);
-    a.click();
-    document.body.removeChild(a);
+  const handleDownload = async () => {
+    if (isDownloading) return;
+    setIsDownloading(true);
+
+    try {
+      if (subjectData.link_type === 'google_drive') {
+        const fileId = getGoogleFileId(subjectData.link);
+        const apiKey = process.env.NEXT_PUBLIC_GOOGLE_API_KEY;
+
+        if (!fileId || !apiKey) {
+          throw new Error('Missing Google Drive file ID or API key.');
+        }
+
+        const response = await fetch(
+          `https://www.googleapis.com/drive/v3/files/${fileId}?alt=media&key=${apiKey}`
+        );
+
+        if (!response.ok) {
+          throw new Error(`Download failed with status ${response.status}.`);
+        }
+
+        const blob = await response.blob();
+        const url = window.URL.createObjectURL(blob);
+        const link = document.createElement('a');
+        link.href = url;
+        link.setAttribute('download', subjectData.name);
+        document.body.appendChild(link);
+        link.click();
+        document.body.removeChild(link);
+        window.URL.revokeObjectURL(url);
+        return;
+      }
+
+      const downloadUrl =
+        subjectData.link_type === 'sharepoint'
+          ? getSharepointDownloadUrl(subjectData.link)
+          : subjectData.link;
+
+      const link = document.createElement('a');
+      link.href = downloadUrl;
+      link.setAttribute('download', subjectData.name);
+      link.rel = 'noopener noreferrer';
+      link.target = '_blank';
+      document.body.appendChild(link);
+      link.click();
+      document.body.removeChild(link);
+    } catch (error) {
+      console.error('Download failed:', error);
+      alert('Failed to download the file. Please try previewing it instead.');
+    } finally {
+      setIsDownloading(false);
+    }
   };
 
   // Determine the best way to embed based on link type
@@ -116,12 +151,15 @@ export default function SubjectPageClient({
           <div className="flex items-center gap-2 flex-shrink-0">
             <button
               onClick={handleDownload}
-              className="inline-flex items-center justify-center h-9 w-9 sm:h-auto sm:w-auto sm:px-3 sm:py-2 text-sm font-medium text-slate-700 dark:text-slate-200 bg-white dark:bg-slate-800 border border-slate-200 dark:border-slate-700 hover:bg-slate-50 dark:hover:bg-slate-700 rounded-none transition-colors whitespace-nowrap"
+              disabled={isDownloading}
+              className="inline-flex items-center justify-center h-9 w-9 sm:h-auto sm:w-auto sm:px-3 sm:py-2 text-sm font-medium text-slate-700 dark:text-slate-200 bg-white dark:bg-slate-800 border border-slate-200 dark:border-slate-700 hover:bg-slate-50 dark:hover:bg-slate-700 rounded-none transition-colors whitespace-nowrap disabled:opacity-60 disabled:cursor-not-allowed"
               aria-label="Download"
               title="Download"
             >
               <Download size={16} />
-              <span className="hidden sm:inline">Download</span>
+              <span className="hidden sm:inline">
+                {isDownloading ? 'Downloading…' : 'Download'}
+              </span>
             </button>
             <a
               href={subjectData.link}
