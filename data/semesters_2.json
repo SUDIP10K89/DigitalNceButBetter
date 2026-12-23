@@ -1,120 +1,230 @@
-[
-  {
+ [
+ {
     "semester": "5th Semester",
     "subjects": [
       {
-        "name": "Concrete Technology",
-        "link": "https://drive.google.com/file/d/1w1MfmNr1ukj1lmx0btZDpajqeGUeNrd2/view?usp=sharing",
-        "link_type": "google_drive"
-      },
-      {
-        "name": "Engineering Hydrology",
-        "link": "https://drive.google.com/file/d/1r7ihD6guVxEMg0o4DElwfMsMiR0Agj4a/view?usp=sharing",
+        "name": "Design of Timber and Masonry Structures",
+        "link": "https://drive.google.com/file/d/1B9Uqh03M-EfQS8NCnz2oID3FNdr75i-L/view?usp=sharing",
         "link_type": "google_drive"
       },
       {
         "name": "Foundation Engineering",
-        "link": "https://drive.google.com/file/d/1qO_yGyQurZcjiXvZawR7ehuRGPY15yu5/view?usp=sharing",
+        "link": "https://drive.google.com/file/d/1yA097PyjY86QraR8gdRSOElrCguCNQfP/view?usp=sharing",
         "link_type": "google_drive"
       },
       {
-        "name": "Numerical Methods",
-        "link": "https://drive.google.com/file/d/1e5i6g4ASibQI9v-VKNNVefmlr_-4lRPV/view?usp=sharing",
+        "name": "Design of Steel Structures",
+        "link": "https://drive.google.com/file/d/1KgoAo7DBCG_aipNOYl-QRaxOPdmr7Kp8/view?usp=sharing",
         "link_type": "google_drive"
       },
       {
-        "name": "Theory of Structure II",
-        "link": "https://drive.google.com/file/d/1Wy8rauCMAdU6isQ4FGCTiW8LIknc06BH/view?usp=sharing",
+        "name": "Transportation Engineering I",
+        "link": "https://drive.google.com/file/d/1VRGXBQ4yvbJAsvqHXnSpCGG320g5oM3G/view?usp=sharing",
         "link_type": "google_drive"
       },
       {
-        "name": "Water Supply Engineering",
-        "link": "https://drive.google.com/file/d/1U_a81asWsTCUwz8Bqp0HI319kSu24zid/view?usp=sharing",
+        "name": "Sanitary Engineering",
+        "link": "https://drive.google.com/file/d/1LDNAshT8KWtgTNFeWrVWHmmkoroYVVXy/view?usp=sharing",
+        "link_type": "google_drive"
+      },
+      {
+        "name": "Engineering Hydrology",
+        "link": "https://drive.google.com/file/d/1CB57TjtEu2DR1Ym7gKCPRHbrYeE5KSM3/view?usp=sharing",
+        "link_type": "google_drive"
+      },
+      {
+        "name": "Engineering Economics",
+        "link": "https://drive.google.com/file/d/1NYPN0Zw19pwNbD42ZyzQ7DKmN5ViWsRT/view?usp=sharing",
+        "link_type": "google_drive"
+      },
+      {
+        "name": "Digital Signal Processing and Application",
+        "link": "https://drive.google.com/file/d/1_rK0QFu7a_ueX-6l76E0gV5oPD_7DraZ/view?usp=sharing",
+        "link_type": "google_drive"
+      },
+      {
+        "name": "Engineering Thermodynamics and Heat Transfer",
+        "link": "https://drive.google.com/file/d/11gfvG-TNrDtkLz9l6MGGljXv5nFCpryv/view?usp=sharing",
+        "link_type": "google_drive"
+      },
+      {
+        "name": "Project Engineering Management",
+        "link": "https://drive.google.com/file/d/1TtvQSY3CXdfiLHHRS1mTIPjmYlVUGNKo/view?usp=sharing",
+        "link_type": "google_drive"
+      },
+      {
+        "name": "Power Electronics",
+        "link": "https://drive.google.com/file/d/1162JcyAPBGOVdDErnsj1Qqzrxbo2cGWh/view?usp=sharing",
+        "link_type": "google_drive"
+      },
+      {
+        "name": "Digital Control System",
+        "link": "https://drive.google.com/file/d/1QxnVuFlVS6CHLt5Bqiu0kIeqQgvPdjj-/view?usp=sharing",
+        "link_type": "google_drive"
+      },
+      {
+        "name": "Switchgear and Protection",
+        "link": "https://drive.google.com/file/d/1NxXqTI9bdinhVN_opY4bFy-9BTzS1q_6/view?usp=sharing",
+        "link_type": "google_drive"
+      },
+      {
+        "name": "Electric Machine Design",
+        "link": "https://drive.google.com/file/d/1_GEmVPz-D8aqK-wm_-Da5KkHfjayfx-a/view?usp=sharing",
         "link_type": "google_drive"
       },
       {
         "name": "Probability and Statistics",
-        "link": "https://drive.google.com/file/d/1Qz5NGj_RfoWwpQK1Yd4k8YS8O3Sa1oU1/view?usp=sharing",
+        "link": "https://drive.google.com/file/d/1qoJ7EyAXCVkNW0UvRC7niSkXXs-3t6G8/view?usp=sharing",
         "link_type": "google_drive"
       },
       {
-        "name": "Electrical Machine Design",
-        "link": "https://drive.google.com/file/d/1WMW4q4RqQvZGT-jxX5BibBkhJTVA3biv/view?usp=sharing",
+        "name": "Database Management System",
+        "link": "https://drive.google.com/file/d/11UGuUbdwXIcVvi1iESCdtpGT8_cI0n4-/view?usp=sharing",
         "link_type": "google_drive"
       },
       {
-        "name": "Instrumentation II",
-        "link": "https://drive.google.com/file/d/1VIPvWytmHxfPf86mKeqMttB-dCiAHvAw/view?usp=sharing",
+        "name": "Web Application Programming",
+        "link": "https://drive.google.com/file/d/1_nCCJWGaVBxQ1cd1QgVkfTRBAizBZQ91/view?usp=sharing",
         "link_type": "google_drive"
       },
       {
-        "name": "Control System",
-        "link": "https://drive.google.com/file/d/1MPVLRGM0gDhHnXKbXrF5Ez5w6M4pXaJK/view?usp=sharing",
+        "name": "Computer Organization and Architecture",
+        "link": "https://drive.google.com/file/d/1i3EH8wcwK3IaHzePSZzJbSYBrLjn6yOK/view?usp=sharing",
+        "link_type": "google_drive"
+      },
+      {
+        "name": "Computer Networks",
+        "link": "https://drive.google.com/file/d/1hS4Ez4rsrrgDjk8aezU9ZrS4PMkR8fIY/view?usp=sharing",
+        "link_type": "google_drive"
+      },
+      {
+        "name": "Artificial Intelligence",
+        "link": "https://drive.google.com/file/d/14m4po5LPImPybltxrV7yMlf-qQyov7JT/view?usp=sharing",
+        "link_type": "google_drive"
+      },
+      {
+        "name": "Filter Design",
+        "link": "https://drive.google.com/file/d/1WOe1Rh0F2MRLoCV2EdL36cybgEjX2Gvw/view?usp=sharing",
+        "link_type": "google_drive"
+      },
+      {
+        "name": "Embedded Systems",
+        "link": "https://drive.google.com/file/d/1X2tdLZY_upZWbRHxOrCNDlzcqBVKIAeY/view?usp=sharing",
+        "link_type": "google_drive"
+      },
+      {
+        "name": "Propogation and Antenna",
+        "link": "https://drive.google.com/file/d/1NHY_PJ5NyaZb9JO_RvjKPKXjQZMcPkqr/view?usp=sharing",
+        "link_type": "google_drive"
+      },
+      {
+        "name": "Numerical Methods",
+        "link": "https://drive.google.com/file/d/1qKadhAo4JoTb8txT00nwiaw_7K3Ylv6J/view?usp=sharing",
+        "link_type": "google_drive"
+      },
+      {
+        "name": "Theory of Structure II",
+        "link": "https://drive.google.com/file/d/1TfWh_f8I6_PqYYkRMdSqf5ZVlJTyW2My/view?usp=sharing",
+        "link_type": "google_drive"
+      },
+      {
+        "name": "Foundation Engineering",
+        "link": "https://drive.google.com/file/d/1PH97Di0eojLvtv_xNIP5g89Ll0EgzN9z/view?usp=sharing",
+        "link_type": "google_drive"
+      },
+      {
+        "name": "Water Supply Engineering",
+        "link": "https://drive.google.com/file/d/1m48Wr_koYnz23VovgIi_zMT981tF4L6t/view?usp=sharing",
+        "link_type": "google_drive"
+      },
+      {
+        "name": "Concrete Technology",
+        "link": "https://drive.google.com/file/d/1MnE4MEOjbcTKAO5Zm4ax_X-IqTCQ8fJK/view?usp=sharing",
+        "link_type": "google_drive"
+      },
+      {
+        "name": "Engineering Hydrology",
+        "link": "https://drive.google.com/file/d/1vC_F6x1wYoaOm-YsXgkI7cn17CDNX-sq/view?usp=sharing",
         "link_type": "google_drive"
       },
       {
         "name": "Communication English",
-        "link": "https://drive.google.com/file/d/1QXh4eBrfG5t3xHryd-JCp-eXKY9rJ9tb/view?usp=sharing",
+        "link": "https://drive.google.com/file/d/1G5WhyoHiK3J9dDGnnXfjyzBNGekCrcs1/view?usp=sharing",
         "link_type": "google_drive"
       },
       {
-        "name": "Power Syatem Analysis II",
-        "link": "https://drive.google.com/file/d/1XUtbAqtPT1mQ7xI93Bjf11LZ98sJgT7Z/view?usp=sharing",
-        "link_type": "google_drive"
-      },
-      {
-        "name": "Electrical Machine II",
-        "link": "https://drive.google.com/file/d/1DQ66O8FJvX1-O1X9raVunXKw2v6Giv22/view?usp=sharing",
-        "link_type": "google_drive"
-      },
-      {
-        "name": "Computer Graphics",
-        "link": "https://drive.google.com/file/d/1_2MvAfb0YwY8LN6OREWbWgHqghd-Erz9/view?usp=sharing",
-        "link_type": "google_drive"
-      },
-      {
-        "name": "Computer Organization Architecture",
-        "link": "https://drive.google.com/file/d/1Xd6m2Nsfx6qt3gUUiZ3Z-qzX_Svyo1wW/view?usp=sharing",
-        "link_type": "google_drive"
-      },
-      {
-        "name": "Data Communication",
-        "link": "https://drive.google.com/file/d/1iRSbRmym1VlC-8MbBEHwlZaM-7_SFB2A/view?usp=sharing",
+        "name": "Probability and Statistics",
+        "link": "https://drive.google.com/file/d/1m6izirpC_oFg-32ciqKknx4cF5WxquuJ/view?usp=sharing",
         "link_type": "google_drive"
       },
       {
         "name": "Software Engineering",
-        "link": "https://drive.google.com/file/d/1dqgqjfD2fm-978NUEQpGMJZENh2mA6Wb/view?usp=sharing",
+        "link": "https://drive.google.com/file/d/1M-If5d7fzoEUuYfvyGRhvkMVIvKwcYNx/view?usp=sharing",
         "link_type": "google_drive"
       },
       {
-        "name": "Advnaced Electronics",
-        "link": "https://drive.google.com/file/d/1dYoeRrO7Lk-2I4f-EUTEbDq5sZNF-TPS/view?usp=sharing",
+        "name": "Data Communication",
+        "link": "https://drive.google.com/file/d/1zE0RsMmkN8p2R344fqdmGVNBcDrQ-WJn/view?usp=sharing",
         "link_type": "google_drive"
       },
       {
-        "name": "Computer Network(BEI)",
-        "link": "https://drive.google.com/file/d/16yZCuCR0gLCM4pIuXKVtvN96ICCbwTUH/view?usp=sharing",
+        "name": "Computer Organization Architecture",
+        "link": "https://drive.google.com/file/d/1a4mhgKvPIFRSn_9sQ5tWHRjS96OSglN_/view?usp=sharing",
         "link_type": "google_drive"
       },
       {
-        "name": "Operating System(BEI)",
-        "link": "https://drive.google.com/file/d/19jW4ArZeFDpqDUtB6iXactthjLZrTayl/view?usp=sharing",
+        "name": "Instrumentation II",
+        "link": "https://drive.google.com/file/d/1iRd-7T2tJAQugmZcFuh8xtku0RWPd_oF/view?usp=sharing",
         "link_type": "google_drive"
       },
       {
-        "name": "Filter Design(BEI)",
-        "link": "https://drive.google.com/file/d/1XnTB0rK5HhViyhLjJlvU01h0luvsk3nW/view?usp=sharing",
+        "name": "Computer Graphics",
+        "link": "https://drive.google.com/file/d/1beeHL3xnGEGdrMxvWRM1KH5xzoMHvF6L/view?usp=sharing",
         "link_type": "google_drive"
       },
       {
-        "name": "Database Management Systems(BEI)",
-        "link": "https://drive.google.com/file/d/1HPMZQrzZPZWKnoko0u6MkJI6bxHSLb7Q/view?usp=sharing",
+        "name": "Control System",
+        "link": "https://drive.google.com/file/d/1moqSApahLg7os3q1AGaXclCM8t5RBfQc/view?usp=sharing",
+        "link_type": "google_drive"
+      },
+      {
+        "name": "Electrical Machine II",
+        "link": "https://drive.google.com/file/d/17c_f7odKCmeTYp4MNcObpe8P21CN8b3d/view?usp=sharing",
+        "link_type": "google_drive"
+      },
+      {
+        "name": "Power Syatem Analysis II",
+        "link": "https://drive.google.com/file/d/1aAoWdbmJQhf057mSol8t8AhQymWUmTnW/view?usp=sharing",
+        "link_type": "google_drive"
+      },
+      {
+        "name": "Electrical Machine Design",
+        "link": "https://drive.google.com/file/d/1OMgJxa1g8X419ExzeESzEaYLvazfbtTp/view?usp=sharing",
+        "link_type": "google_drive"
+      },
+      {
+        "name": "Database Management Systems",
+        "link": "https://drive.google.com/file/d/1It_TSwb_t-rA1D1vQpR1Y6L_AK1OENQX/view?usp=sharing",
+        "link_type": "google_drive"
+      },
+      {
+        "name": "Computer Network",
+        "link": "https://drive.google.com/file/d/1sidzjiX1d9lELXTXkKFHvz4Bd2-HdDo8/view?usp=sharing",
+        "link_type": "google_drive"
+      },
+      {
+        "name": "Operating System",
+        "link": "https://drive.google.com/file/d/104-nzrcRMtuPVzJx9407mjkQvegetqg0/view?usp=sharing",
+        "link_type": "google_drive"
+      },
+      {
+        "name": "Filter Design",
+        "link": "https://drive.google.com/file/d/18KrOx73prYBBSZko1Uo91JdaegW16URE/view?usp=sharing",
         "link_type": "google_drive"
       },
       {
         "name": "Engineering Economics(BEI)",
-        "link": "https://drive.google.com/file/d/1nI-nxFrca2-87s1XEcYxBLdBPZ94ilxf/view?usp=sharing",
+        "link": "https://drive.google.com/file/d/1f0TSQHtGRSGUQXcmSb5fuoBrJnkn_SJe/view?usp=sharing",
         "link_type": "google_drive"
       }
     ]
@@ -123,113 +233,148 @@
     "semester": "6th Semester",
     "subjects": [
       {
-        "name": "Transportation Engineering",
-        "link": "https://drive.google.com/file/d/1LJ69tnTNaJBTJnUWmYJgAxWOWpkrUPru/view?usp=sharing",
+        "name": "Design of RCC Structure",
+        "link": "https://drive.google.com/file/d/1SsLB2j6mWrIgMA6XmKqIqvKuzsRLZgeR/view?usp=sharing",
         "link_type": "google_drive"
       },
       {
-        "name": "Sanitary Engineering",
-        "link": "https://drive.google.com/file/d/1psDfbHu98F3cd1Z0R-JMeoPfCX3vHlRO/view?usp=sharing",
-        "link_type": "google_drive"
-      },
-      {
-        "name": "Irrigation and Drainage Engineering",
-        "link": "https://drive.google.com/file/d/14wVMu0DdS5OfNOTuzLn09ieqT654XZje/view?usp=sharing",
+        "name": "Professional And Social Engineering",
+        "link": "https://drive.google.com/file/d/1WZV85_L5m5x4x01Z-sKPNykABWVLbz-o/view?usp=sharing",
         "link_type": "google_drive"
       },
       {
         "name": "Engineering Economics",
-        "link": "https://drive.google.com/file/d/12iMduQ_EHVqtOgFg6QdpzSICeGCpLNxj/view?usp=sharing",
+        "link": "https://drive.google.com/file/d/1s0kT7XfhNwXL44C6cOIqhsmk4EmIYTdJ/view?usp=sharing",
         "link_type": "google_drive"
       },
       {
-        "name": "Design of Steel and Timber Structure",
-        "link": "https://drive.google.com/file/d/1PEDKYseX1xAtbqfHdzouVscHluYpAQqG/view?usp=sharing",
+        "name": "Industrial Instrumentation and Automation",
+        "link": "https://drive.google.com/file/d/1uPjMk793GtesdSnyxawRrYQBN3i8Oi7q/view?usp=sharing",
         "link_type": "google_drive"
       },
       {
-        "name": "Building Technology",
-        "link": "https://drive.google.com/file/d/18uS1AejdsAuUNfMUg81L-II4eEOiI3tZ/view?usp=sharing",
+        "name": "Electrical Drives",
+        "link": "https://drive.google.com/file/d/1g7gSUc4HP9jSfuPJUVOG0kl3eWFupffC/view?usp=sharing",
         "link_type": "google_drive"
       },
       {
-        "name": "Communication English",
-        "link": "https://drive.google.com/file/d/19X3REp_ye0WutcT-eSKt6atDAntqp3GZ/view?usp=sharing",
+        "name": "Artifical Intelligence",
+        "link": "https://drive.google.com/file/d/1BBLgPwEf15NlVZ0VohbFznUx4P5TSMSs/view?usp=sharing",
         "link_type": "google_drive"
       },
       {
-        "name": "Digital Control System",
-        "link": "https://drive.google.com/file/d/1Lb8MkPXkmMrDsGmYLbLzts0mjIfUxjRN/view?usp=sharing",
-        "link_type": "google_drive"
-      },
-      {
-        "name": "Hydropower",
-        "link": "https://drive.google.com/file/d/1Bjn3Mknpbm4zs-Dnu_XXEdQd6hF1YhON/view?usp=sharing",
-        "link_type": "google_drive"
-      },
-      {
-        "name": "Industrial Power Distribution",
-        "link": "https://drive.google.com/file/d/1vl48HE-diPImZqb0PHjYMeB52J-uhJlW/view?usp=sharing",
-        "link_type": "google_drive"
-      },
-      {
-        "name": "Signal Analysis",
-        "link": "https://drive.google.com/file/d/1R61bZtdwe9maHoGWJzi5ShuNiEeRk3ay/view?usp=sharing",
-        "link_type": "google_drive"
-      },
-      {
-        "name": "Switchgear and Protection",
-        "link": "https://drive.google.com/file/d/17P5qEtNxcELmqk1hKCLkJkQkmtwxa_gC/view?usp=sharing",
-        "link_type": "google_drive"
-      },
-      {
-        "name": "Artificial Intelligence",
-        "link": "https://drive.google.com/file/d/1N5cnVN-ZlQ7a0dCzU4prg-voCtTScVlJ/view?usp=sharing",
-        "link_type": "google_drive"
-      },
-      {
-        "name": "Database Management System",
-        "link": "https://drive.google.com/file/d/1FAtWys7SAedLk4IjI5Z0_CiUsZWvUZgP/view?usp=sharing",
-        "link_type": "google_drive"
-      },
-      {
-        "name": "Embedded System",
-        "link": "https://drive.google.com/file/d/1ThbUSt7-2yKeIr2o3zuFWVQsZ3ChhBa8/view?usp=sharing",
-        "link_type": "google_drive"
-      },
-      {
-        "name": "Object Oriented Analysis and Design",
-        "link": "https://drive.google.com/file/d/1XVo9QHf5Y_VPepShqclLXx3CG6dp8Jxp/view?usp=sharing",
-        "link_type": "google_drive"
-      },
-      {
-        "name": "Operating System",
-        "link": "https://drive.google.com/file/d/1qKmfWXdt9eJEW9UZChoqomf8RSmKkCa0/view?usp=sharing",
+        "name": "Software Engineering",
+        "link": "https://drive.google.com/file/d/1KazVJOnrB_hUK2qRGHcK82aZ8zxRm2Jw/view?usp=sharing",
         "link_type": "google_drive"
       },
       {
         "name": "Communication Systems",
-        "link": "https://drive.google.com/file/d/10PHfrfrtNP238QSptUfzmfwguojxYJqd/view?usp=sharing",
+        "link": "https://drive.google.com/file/d/1zgmJqRy0Zlvm3fPPuHq1ZjJibnC_pMnZ/view?usp=sharing",
+        "link_type": "google_drive"
+      },
+      {
+        "name": "Transportation Engineering",
+        "link": "https://drive.google.com/file/d/11-PPc68gutFAPsRhPb3wLBOug5RKUHV8/view?usp=sharing",
+        "link_type": "google_drive"
+      },
+      {
+        "name": "Sanitary Engineering",
+        "link": "https://drive.google.com/file/d/1ELHO7ObkOqP1WNXHcUMoVyKYlTvYEkER/view?usp=sharing",
+        "link_type": "google_drive"
+      },
+      {
+        "name": "Irrigation and Drainage Engineering",
+        "link": "https://drive.google.com/file/d/1BQ0nnLBQQhgABopTFOpKmceejnB6OLIQ/view?usp=sharing",
+        "link_type": "google_drive"
+      },
+      {
+        "name": "Engineering Economics",
+        "link": "https://drive.google.com/file/d/1v2TfE9GQoQTQ9IEbfUeiYY_K1Ne3wugZ/view?usp=sharing",
+        "link_type": "google_drive"
+      },
+      {
+        "name": "Design of Steel and Timber Structure",
+        "link": "https://drive.google.com/file/d/1_2ZAAabLXpnXSvUsboJFPxEUV7NhK5Dh/view?usp=sharing",
+        "link_type": "google_drive"
+      },
+      {
+        "name": "Building Technology",
+        "link": "https://drive.google.com/file/d/1pp-hvosDz7l_YbnOtMDrYojhvKR729L0/view?usp=sharing",
+        "link_type": "google_drive"
+      },
+      {
+        "name": "Communication English",
+        "link": "https://drive.google.com/file/d/1z6rQqPw2Ww5Ofuz1dbop1mfmM4L2iSUG/view?usp=sharing",
+        "link_type": "google_drive"
+      },
+      {
+        "name": "Digital Control System",
+        "link": "https://drive.google.com/file/d/1r1_98zO8F0FinPu-nxPizCLS_zQ_Q-GT/view?usp=sharing",
+        "link_type": "google_drive"
+      },
+      {
+        "name": "Hydropower",
+        "link": "https://drive.google.com/file/d/1y1jOrgErdRujC6krCoOyv9YvjSx8PyvF/view?usp=sharing",
+        "link_type": "google_drive"
+      },
+      {
+        "name": "Industrial Power Distribution",
+        "link": "https://drive.google.com/file/d/19shWhLTYRORvvQxxwLphHH-2K9OxUB_w/view?usp=sharing",
+        "link_type": "google_drive"
+      },
+      {
+        "name": "Signal Analysis",
+        "link": "https://drive.google.com/file/d/1Qn4DB7HyCSYtAJYDRCK9PG7FfGEKQcxA/view?usp=sharing",
+        "link_type": "google_drive"
+      },
+      {
+        "name": "Switchgear and Protection",
+        "link": "https://drive.google.com/file/d/1LJq-ysyQ4j9lUh6TFUAOEBGU8PlykD2t/view?usp=sharing",
+        "link_type": "google_drive"
+      },
+      {
+        "name": "Artificial Intelligence",
+        "link": "https://drive.google.com/file/d/1qxMv29fBHXOP_znMo98FjpM46RqC-KYA/view?usp=sharing",
+        "link_type": "google_drive"
+      },
+      {
+        "name": "Database Management System",
+        "link": "https://drive.google.com/file/d/12chm0uXXocUWm-ep0v835jUD4IvPR_pC/view?usp=sharing",
+        "link_type": "google_drive"
+      },
+      {
+        "name": "Object Oriented Analysis and Design",
+        "link": "https://drive.google.com/file/d/1TaZWFojPS2EA0Z430lIloWCM5DdBXv0q/view?usp=sharing",
+        "link_type": "google_drive"
+      },
+      {
+        "name": "Operating System",
+        "link": "https://drive.google.com/file/d/1HbvNQYSO3xLz-E8m72nXKu8Pbp9-iPDb/view?usp=sharing",
+        "link_type": "google_drive"
+      },
+      {
+        "name": "Communication System I",
+        "link": "https://drive.google.com/file/d/1tOgNk_77g4Pq9pPplyFy36Nn5rqDumHC/view?usp=sharing",
+        "link_type": "google_drive"
+      },
+      {
+        "name": "Communication Systems",
+        "link": "https://drive.google.com/file/d/16e3PqOtukvWRAqupEdGz3n0PRKpYStNx/view?usp=sharing",
         "link_type": "google_drive"
       },
       {
         "name": "Propagation and Antenna",
-        "link": "https://drive.google.com/file/d/15NZNjlaMv1QP9rQ46jAS3Pc7_qm5PMqG/view?usp=sharing",
-        "link_type": "google_drive"
-      },
-      {
-        "name": "Computer Network",
-        "link": "https://drive.google.com/file/d/11Vacvpja_QJr-cDPhUWSWbupcpIo5E-n/view?usp=sharing",
+        "link": "https://drive.google.com/file/d/1nB5u0WmUM-Cvsy7eiMvMT9OGEtmyJFlE/view?usp=sharing",
         "link_type": "google_drive"
       },
       {
         "name": "Project Management(BEI)",
-        "link": "https://drive.google.com/file/d/1jRfTSTEQy3fE_nRzAeHXhqBpG_4zIUZH/view?usp=sharing",
+        "link": "https://drive.google.com/file/d/1qHTp_ZpFk2DkQ_ZeNs41Hx8VeiAj2-t0/view?usp=sharing",
         "link_type": "google_drive"
       },
       {
         "name": "Object Oriented Software Engineering",
-        "link": "https://drive.google.com/file/d/1e-ossAfElxERCjk7_pnqvSpY_mfFEtSP/view?usp=sharing",
+        "link": "https://drive.google.com/file/d/1WirOy-I9IFDTqWD_Rv8H6ZNy6zINbIuz/view?usp=sharing",
         "link_type": "google_drive"
       }
     ]
@@ -244,7 +389,7 @@
       },
       {
         "name": "Project Engineering",
-        "link": "https://drive.google.com/file/d/189Wsl8wDzFbAXhe4DcT79gWDBJAPuyXc/view?usp=sharing",
+        "link": "https://drive.google.com/file/d/1GOSigJPgTJWlDvGsh1-cRjqLwv6C7p1Q/view?usp=sharing",
         "link_type": "google_drive"
       },
       {
@@ -258,8 +403,8 @@
         "link_type": "google_drive"
       },
       {
-        "name": "Estimating _ Costing",
-        "link": "https://drive.google.com/file/d/1gI0T16hE0JVxQTuETCOvQtgrdIY58kD1/view?usp=sharing",
+        "name": "Estimating & Costing",
+        "link": "https://drive.google.com/file/d/1zxLNGQyzN-HGM616Wrm_BTy11XrxHtlP/view?usp=sharing",
         "link_type": "google_drive"
       },
       {
@@ -269,17 +414,12 @@
       },
       {
         "name": "Power Electronics",
-        "link": "https://drive.google.com/file/d/1zBBtoBb2P8V72ahVMhFh5yRqPs6JVX1D/view?usp=sharing",
-        "link_type": "google_drive"
-      },
-      {
-        "name": "Power Plant Equipment",
-        "link": "https://drive.google.com/file/d/1hxQzwnxx-rS-g0a6Ux1R-Uz2TcyhXCGc/view?usp=sharing",
+        "link": "https://drive.google.com/file/d/1Pwlkoa1DaDcuopmiizMt9tqyws95c7om/view?usp=sharing",
         "link_type": "google_drive"
       },
       {
         "name": "Technology, Environment and Society",
-        "link": "https://drive.google.com/file/d/1Jh4xDH1Riidm_OrVRMkqsv6oOTswdWO4/view?usp=sharing",
+        "link": "https://drive.google.com/file/d/1dVOuu7FUHXk4AaTcMXBtAqpcAWZYsbg_/view?usp=sharing",
         "link_type": "google_drive"
       },
       {
@@ -288,8 +428,13 @@
         "link_type": "google_drive"
       },
       {
+        "name": "Power Plant Equipment",
+        "link": "https://drive.google.com/file/d/1hxQzwnxx-rS-g0a6Ux1R-Uz2TcyhXCGc/view?usp=sharing",
+        "link_type": "google_drive"
+      },
+      {
         "name": "Project Management",
-        "link": "https://drive.google.com/file/d/1FkI8CQLbb1cvdT0YTwKJN8MwFjRmz8g5/view?usp=sharing",
+        "link": "https://drive.google.com/file/d/1qmktRPon_8kSqQQpzCCWwAuZ7CcS85Bw/view?usp=sharing",
         "link_type": "google_drive"
       },
       {
@@ -298,67 +443,67 @@
         "link_type": "google_drive"
       },
       {
-        "name": "Energy Environment _ Society",
-        "link": "https://drive.google.com/file/d/1wYR6A1vnoUOfrSmqTeoWHOqoxtngy7YF/view?usp=sharing",
+        "name": "Energy Environment & Society",
+        "link": "https://drive.google.com/file/d/10emFyQEDf5BPFb4R-b_Bh9wB9XPZ_Vng/view?usp=sharing",
         "link_type": "google_drive"
       },
       {
         "name": "Distributed System",
-        "link": "https://drive.google.com/file/d/1pZYQ-vaOpmdLkMYBrI6pO9Rr7Iyjr8hh/view?usp=sharing",
+        "link": "https://drive.google.com/file/d/1VFTdOXPzW7L8vuUetZ48mORARwFsuoAy/view?usp=sharing",
         "link_type": "google_drive"
       },
       {
-        "name": "Digital Signai Analysis _ Processing",
-        "link": "https://drive.google.com/file/d/1vaErecW8441J_O8HNnUsWQnmni5r2-yo/view?usp=sharing",
+        "name": "Digital Signai Analysis & Processing",
+        "link": "https://drive.google.com/file/d/1XEHmPbEmobEm5_m2021DKuzt41qJlADr/view?usp=sharing",
         "link_type": "google_drive"
       },
       {
-        "name": "Filter Design(old course)",
+        "name": "Filter Design",
         "link": "https://drive.google.com/file/d/1rA5ZzPCv6EOayG2FSfNJQiHZg0LM2tb0/view?usp=sharing",
         "link_type": "google_drive"
       },
       {
-        "name": "Communication Systems II(old course)",
+        "name": "Communication Systems II",
         "link": "https://drive.google.com/file/d/1zvbMZ1s1ZrVz54SvN8gW4Afqze10bItz/view?usp=sharing",
         "link_type": "google_drive"
       },
       {
-        "name": "Telecommunication(old course)",
+        "name": "Telecommunication",
         "link": "https://drive.google.com/file/d/1VfUSWtcBz1fAf2qxoFoPdi4gBPCuZHey/view?usp=sharing",
         "link_type": "google_drive"
       },
       {
-        "name": "Wireless Communication(BEI)",
-        "link": "https://drive.google.com/file/d/1cz5ZYvzYkLSiix74Gj_PlDHgay_RdYH2/view?usp=sharing",
+        "name": "Wireless Communication",
+        "link": "https://drive.google.com/file/d/1rCcy3Cm27UyMXSDey6PdIGAbui7v1y5Q/view?usp=sharing",
         "link_type": "google_drive"
       },
       {
-        "name": "Digital Signal Analysis and Processing(BEI)",
-        "link": "https://drive.google.com/file/d/1vaErecW8441J_O8HNnUsWQnmni5r2-yo/view?usp=sharing",
+        "name": "Digital Signal Analysis and Processing",
+        "link": "https://drive.google.com/file/d/1XEHmPbEmobEm5_m2021DKuzt41qJlADr/view?usp=sharing",
         "link_type": "google_drive"
       },
       {
-        "name": "RF and Microwave Engineering(BEI)",
+        "name": "RF and Microwave Engineering",
         "link": "https://drive.google.com/file/d/1CMA_Ds8YRy4BNrqE_W1daBvgB7q5tbAP/view?usp=sharing",
         "link_type": "google_drive"
       },
       {
-        "name": "Artificial Intelligence(BEI)",
-        "link": "https://drive.google.com/file/d/1JzeHQSNjH7JeeLSu7v6CSe8JNVFFGK4-/view?usp=sharing",
+        "name": "Artificial Intelligence",
+        "link": "https://drive.google.com/file/d/10rKdZI18oD3LJ2TrHJnpKn1gewipG978/view?usp=sharing",
         "link_type": "google_drive"
       },
       {
-        "name": "Enterprise Computing(BEI and BCT)",
+        "name": "Enterprise Computing",
         "link": "https://drive.google.com/file/d/1BJe_goiGHoH0nbJ6bZy1zQyAJpi5kYr8/view?usp=sharing",
         "link_type": "google_drive"
       },
       {
-        "name": "Aero_nautical TeJecom-munication(BEI and BCT)",
+        "name": "Aero_nautical TeJecom-munication)",
         "link": "https://drive.google.com/file/d/1TyExrsqMay072Xmfqh98i73B1JI4KQND/view?usp=sharing",
         "link_type": "google_drive"
       },
       {
-        "name": "Earth Tluzurd",
+        "name": "Earth Hazard",
         "link": "https://drive.google.com/file/d/1BP43YWgpJkQnmX7Q52Pq3nlU5Gs2K75N/view?usp=sharing",
         "link_type": "google_drive"
       },
@@ -384,7 +529,7 @@
       },
       {
         "name": "Computational Techniques in Civil Engineering",
-        "link": "https://drive.google.com/file/d/1CRmyiK_b34btGnpmbPAzbF_giKD7U4CO/view?usp=sharing",
+        "link": "https://drive.google.com/file/d/1FFNkS7jZ0uqU35ovbHstnoMVeuhSeq97/view?usp=sharing",
         "link_type": "google_drive"
       },
       {
@@ -394,59 +539,60 @@
       },
       {
         "name": "Transmission and Distribution",
-        "link": "https://drive.google.com/file/d/1oDSO7XkpcjPXHyYFdSrZg050lP6HRiwy/view?usp=sharing",
+        "link": "https://drive.google.com/file/d/1oDSO7XkpcjPXHyYFdSrZg050lP6HRiwy/view?usp=drive_link",
         "link_type": "google_drive"
       },
       {
         "name": "Power Plant Design",
-        "link": "https://drive.google.com/file/d/1VegaNKHgizHn0Q7DFJNTNhwPGP3O6UtA/view?usp=sharing",
+        "link": "https://drive.google.com/file/d/1VegaNKHgizHn0Q7DFJNTNhwPGP3O6UtA/view?usp=drive_link",
         "link_type": "google_drive"
       },
       {
         "name": "High Voltage Engineering",
-        "link": "https://drive.google.com/file/d/1TR1TmwHK0OVrxZ2uF9WFZ_Fo600EdL_i/view?usp=sharing",
+        "link": "https://drive.google.com/file/d/1xd2FHvV5Xd5xBJltFG2aRlL2xcmsiRHk/view?usp=sharing",
         "link_type": "google_drive"
       },
       {
         "name": "Information System",
-        "link": "https://drive.google.com/file/d/1kt-Sc3LJs-Mu-egSGowWnxGoA3PYQlSG/view?usp=sharing",
+        "link": "https://drive.google.com/file/d/1Y2eRT6DD24hkxJRZRMbkp-gcXUG0vpbz/view?usp=sharing",
         "link_type": "google_drive"
       },
       {
         "name": "Internet and Intranet",
-        "link": "https://drive.google.com/file/d/1oJd1sNErKv6aaSESH8xxGoI8jAxY25E0/view?usp=sharing",
+        "link": "https://drive.google.com/file/d/1smu3cXuyJjbvZwbiMMZlgSO-Np-id82D/view?usp=sharing",
         "link_type": "google_drive"
       },
       {
         "name": "Simulation and Modeling",
-        "link": "https://drive.google.com/file/d/1clBKyYdVJWNFmz_Kj_hvnnWt-SB3_rHo/view?usp=sharing",
+        "link": "https://drive.google.com/file/d/1BILda-RLEidqTHSjkwWnWaPXCJ1MTdbn/view?usp=sharing",
         "link_type": "google_drive"
       },
       {
         "name": "Digital Signal Processing",
-        "link": "https://drive.google.com/file/d/1QUD-K1pIk_5pu8bGhCqrMinePN2KFP9X/view?usp=sharing",
+        "link": "https://drive.google.com/file/d/10IjErSU3DkOYU-zsxpMdXO13EfA0C_C7/view?usp=sharing",
         "link_type": "google_drive"
       },
       {
         "name": "Wireless Communication",
-        "link": "https://drive.google.com/file/d/12ql5puowXaNXwefcY3vXgm1qxLutYj1a/view?usp=sharing",
+        "link": "https://drive.google.com/file/d/1yY2p_9FvFMOCzofT02U-iv7vBst-hj0B/view?usp=sharing",
         "link_type": "google_drive"
       },
       {
         "name": "RF and Microwave Engineering",
-        "link": "https://drive.google.com/file/d/1wqQL33I8tUF-Q4GGMF-WFOUnw8QarvkJ/view?usp=sharing",
+        "link": "https://drive.google.com/file/d/1yY2p_9FvFMOCzofT02U-iv7vBst-hj0B/view?usp=sharing",
         "link_type": "google_drive"
       },
       {
-        "name": "Energy,Environment and Society(BEI)",
-        "link": "https://drive.google.com/file/d/1vuQkTZETdVmswWtpzmCFGyNknQOy_DqP/view?usp=sharing",
+        "name": "Energy,Environment and Society",
+        "link": "https://drive.google.com/file/d/1LrfBwVXSXOTpDhjTCD79B01hrL1ft5rA/view?usp=sharing",
         "link_type": "google_drive"
       },
       {
-        "name": "Telecommunication(BEI)",
-        "link": "https://drive.google.com/file/d/1QVurqjxv_CKC_d6hlycMDx4-Xoz1MLYI/view?usp=sharing",
+        "name": "Telecommunication",
+        "link": "https://drive.google.com/file/d/1ifsfgGFJOUAKUKIi5hoA22s6uXctfvod/view?usp=sharing",
         "link_type": "google_drive"
       }
     ]
   }
+
 ]

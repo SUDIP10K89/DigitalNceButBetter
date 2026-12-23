@@ -1,100 +1,110 @@
-[
-  {
+ [
+ {
     "semester": "1st Semester",
     "subjects": [
       {
-        "name": "Computer Programming (New Course)",
-        "link": "https://nceedunp-my.sharepoint.com/:b:/g/personal/bharat_nce_edu_np/IQBXv5hwEWvFQbY-Joe3vnX9AQ64Et-mZmCdIIrDGnvzOVc?e=IOECgC",
-        "link_type": "sharepoint"
-      },
-      {
-        "name": "Engineering Geology I (New Course)",
-        "link": "https://nceedunp-my.sharepoint.com/:b:/g/personal/bharat_nce_edu_np/IQC0fDfdo1rfS4EsA5wvx282AVfh8X0x94vFzcxh4_NnLCo?e=bse8Gp",
-        "link_type": "sharepoint"
-      },
-      {
-        "name": "Engineering Drawing (New Course)",
-        "link": "https://nceedunp-my.sharepoint.com/:b:/g/personal/bharat_nce_edu_np/IQC4Lhoxh08eSKMIrp-pfNsmAdZp4FfGbSeiR4hLSL9ZS_o?e=ODpGAR",
-        "link_type": "sharepoint"
-      },
-      {
-        "name": "Engineering Physics (New Course)",
-        "link": "https://nceedunp-my.sharepoint.com/:b:/g/personal/bharat_nce_edu_np/IQCYgYM2WS6NSrS8uZlFfj_-AYPA_IT-st79KyauU0UYUaE?e=jTfXz9",
-        "link_type": "sharepoint"
-      },
-      {
-        "name": "Engineering Mathematics I (New Course)",
-        "link": "https://nceedunp-my.sharepoint.com/:b:/g/personal/bharat_nce_edu_np/IQB2lFZ3LUI9TLJVzF6CP4YtAf2eLSowGTgIk8qwcTfZ960?e=tqUXnU",
-        "link_type": "sharepoint"
-      },
-      {
-        "name": "Basic Electrical and Electronics Engineering (New Course)",
-        "link": "https://nceedunp-my.sharepoint.com/:b:/g/personal/bharat_nce_edu_np/IQCHcwCZPNAIRL72sUl5x0EOATF-znM4HP4ZUdkrnfZ4I_w?e=veqxse",
-        "link_type": "sharepoint"
-      },
-      {
-        "name": "Engineering Mechanics (New Course)",
-        "link": "https://nceedunp-my.sharepoint.com/:b:/g/personal/bharat_nce_edu_np/IQBZaPgQOv3ZS5bADuCkd5OkAdoHWPcSGx5yFt8sH0dx-xc?e=cUaHJe",
-        "link_type": "sharepoint"
-      },
-      {
-        "name": "Civil Engineering Materials (New Course)",
-        "link": "https://nceedunp-my.sharepoint.com/:b:/g/personal/bharat_nce_edu_np/IQB7Eoa4jkGiQr-JLWJ_l-cYAcK_FCGsYtjBBUnmpKpSsrM?e=Vh8a7Q",
-        "link_type": "sharepoint"
-      },
-      {
-        "name": "Engineering Chemistry (New Course)",
-        "link": "https://nceedunp-my.sharepoint.com/:b:/g/personal/bharat_nce_edu_np/IQAAkOcghlHUSIgdwrriy3DpAZHrNxhd4saCo18UL0QWp_w?e=mKtev0",
-        "link_type": "sharepoint"
-      },
-      {
-        "name": "Fundamental of Electrical and Electronics Engineering (New Course)",
-        "link": "https://nceedunp-my.sharepoint.com/:b:/g/personal/bharat_nce_edu_np/IQBcq_TEa5AkR7salK__rakJAYisfMpavgV0d0aWHQOsMAA?e=VeZeHc",
-        "link_type": "sharepoint"
-      },
-      {
-        "name": "C Programming",
-        "link": "https://drive.google.com/file/d/1JY4F1z_EfnQAbZbM9M5KFUOXkUMQSHoc/view?usp=sharing",
-        "link_type": "google_drive"
-      },
-      {
-        "name": "Basic Electrical Engineering",
-        "link": "https://drive.google.com/file/d/1-NaO9nPuxyd9Oox_7z5TP2vKtZyPlijK/view?usp=sharing",
-        "link_type": "google_drive"
-      },
-      {
-        "name": "Applied mechanics",
-        "link": "https://drive.google.com/file/d/18Vt8LJwirrOGse2fHGhn2iolI2uTUU_A/view?usp=sharing",
-        "link_type": "google_drive"
-      },
-      {
-        "name": "Engineering Drawing I",
-        "link": "https://drive.google.com/file/d/1wvuScNOV_BY-DL1XCXqHH41yA0MdExqK/view?usp=sharing",
-        "link_type": "google_drive"
-      },
-      {
         "name": "Engineering Mathematics I",
-        "link": "https://drive.google.com/file/d/1xHfO-9pz-aS8O2CJ5zvg3kniBZYiwd-V/view?usp=sharing",
-        "link_type": "google_drive"
-      },
-      {
-        "name": "Engineering Physics",
-        "link": "https://drive.google.com/file/d/1kz7wgTWJ_KeSEwSpP4wenAYt19vompnq/view?usp=sharing",
+        "link": "https://drive.google.com/file/d/1irA1HqL2VP-7Ay1l_XvVhyRyja99-Pn0/view?usp=sharing",
         "link_type": "google_drive"
       },
       {
         "name": "Engineering Chemistry",
-        "link": "https://drive.google.com/file/d/1wXry0DwAQjxtCmri4uiig2IeqhS0qRWP/view?usp=sharing",
+        "link": "https://drive.google.com/file/d/1ooaOsG3qrLwLbFLR1V4q4ZiRA1PmTwNl/view?usp=sharing",
+        "link_type": "google_drive"
+      },
+      {
+        "name": "Computer Programming",
+        "link": "https://drive.google.com/file/d/1spW_3GXW27HMfSJCRXW8lHdpY0oNrzQO/view?usp=sharing",
+        "link_type": "google_drive"
+      },
+      {
+        "name": "Basic Electrical and Electronics Engineering",
+        "link": "https://drive.google.com/file/d/1Av0VbVWzD3xkd5h0QbjbdvM_dyGj9yTf/view?usp=sharing",
+        "link_type": "google_drive"
+      },
+      {
+        "name": "Engineering Mechanics",
+        "link": "https://drive.google.com/file/d/1efQyxvVl3C2u99AIRa13gHJ0y14qLByX/view?usp=sharing",
+        "link_type": "google_drive"
+      },
+      {
+        "name": "Engineering Geology I",
+        "link": "https://drive.google.com/file/d/12MNi9u8Ywio2QLCyPlqn4R3ODCEE1-9D/view?usp=sharing",
+        "link_type": "google_drive"
+      },
+      {
+        "name": "Civil Engineering Materials",
+        "link": "https://drive.google.com/file/d/1iQQ7n82GSblRwIUolzEhcM6Q0sRAV6OI/view?usp=sharing",
+        "link_type": "google_drive"
+      },
+      {
+        "name": "Engineering Drawing",
+        "link": "https://drive.google.com/file/d/1DsOPlNqNo-SiXGNovcs6fcaU5P2Ia8XT/view?usp=sharing",
+        "link_type": "google_drive"
+      },
+      {
+        "name": "Fundamental of Electrical and Electronics Engineering",
+        "link": "https://drive.google.com/file/d/1ORfcbncPO5d-nY3DHK3vmqVnNBDSX5Oe/view?usp=drive_link",
+        "link_type": "google_drive"
+      },
+      {
+        "name": "Engineering Physics",
+        "link": "https://drive.google.com/file/d/1K237eTjKwF_3HtZ1TXUmMCSGqjuc37iN/view?usp=sharing",
+        "link_type": "google_drive"
+      },
+      {
+        "name": "Applied mechanics",
+        "link": "https://drive.google.com/file/d/1GaWCFemCLWXJn9H3O6BLT8iGRaZrd5Cm/view?usp=sharing",
+        "link_type": "google_drive"
+      },
+      {
+        "name": "Electric Circuit I",
+        "link": "https://drive.google.com/file/d/1GwmDIbG8TtauBNDDJUzkp8H1OPITe1Qj/view?usp=sharing",
+        "link_type": "google_drive"
+      },
+      {
+        "name": "Engineering Mathematics I",
+        "link": "https://drive.google.com/file/d/1MYrkQRIeu62JQZ_rCQsLR9MU6l0-2_89/view?usp=sharing",
+        "link_type": "google_drive"
+      },
+      {
+        "name": "C Programming",
+        "link": "https://drive.google.com/file/d/1MIK5FO5D2g_JTUD-buxZDr2XzdGp_RWj/view?usp=sharing",
+        "link_type": "google_drive"
+      },
+      {
+        "name": "Engineering Drawing I",
+        "link": "https://drive.google.com/file/d/1U6HFA6FX1ZobKXReLEBS5A0clV0bTdCe/view?usp=sharing",
+        "link_type": "google_drive"
+      },
+      {
+        "name": "Engineering Chemistry",
+        "link": "https://drive.google.com/file/d/15e-_2LJ-rHKa-evdHCELxpqvuhtRyEK2/view?usp=sharing",
         "link_type": "google_drive"
       },
       {
         "name": "Thermodynamics",
-        "link": "https://drive.google.com/file/d/1nYTd7-CQ-jOCtFVZP0Vq8TxpeTpQPmoY/view?usp=sharing",
+        "link": "https://drive.google.com/file/d/1csGizTHa8kOVLy8yMkuqZsI2E7zUNG02/view?usp=drive_link",
+        "link_type": "google_drive"
+      },
+      {
+        "name": "Engineering Physics",
+        "link": "https://drive.google.com/file/d/1wngjN_005kidKBQ2B7bT7K6ihi6-ahgN/view?usp=sharing",
+        "link_type": "google_drive"
+      },
+      {
+        "name": "Applied mechanics",
+        "link": "https://drive.google.com/file/d/13-_DUd00DTRWoUdhVJt92KryRGrueL3y/view?usp=sharing",
+        "link_type": "google_drive"
+      },
+      {
+        "name": "Basic Electrical Engineering",
+        "link": "https://drive.google.com/file/d/1LEheIwMxQ5P6yTamVs8zN4_2LqVN4QmH/view?usp=sharing",
         "link_type": "google_drive"
       },
       {
         "name": "Digital Logic(BEI)",
-        "link": "https://drive.google.com/file/d/169gfsidLOGzLOvf35ffvQ9iMF1CgiHVM/view?usp=sharing",
+        "link": "https://drive.google.com/file/d/1IMkvnOO63-Qi7gbpa5F390OGNa3GcyKc/view?usp=sharing",
         "link_type": "google_drive"
       }
     ]
@@ -103,53 +113,93 @@
     "semester": "2nd Semester",
     "subjects": [
       {
-        "name": "Advanced Computer Programming(BEL New Course)",
-        "link": "https://drive.google.com/file/d/1s4O0Rh0z8I_VNbD-X_ZMdHZgxmJ-ZQKW/view?usp=sharing",
+        "name": "Engineering Mathematics II",
+        "link": "https://drive.google.com/file/d/1aNtSLbaGLHafZp6RFdQEb5TD9RlfuVpd/view?usp=sharing",
         "link_type": "google_drive"
       },
       {
-        "name": "Logic Circuit(BEI, BCT New Course)",
-        "link": "https://drive.google.com/file/d/1BtyYQcCjcCSJ8LJ_oKSWtBeJJlzFfOOr/view?usp=sharing",
+        "name": "Engineering Physics",
+        "link": "https://drive.google.com/file/d/1HtG80sDEPYandfGzY14BpfsUnUMUbuqE/view?usp=sharing",
         "link_type": "google_drive"
       },
       {
-        "name": "Electrical Circuits and Machines(BEI, BCT New Course)",
-        "link": "https://drive.google.com/file/d/1J_c4dwS7WFhXfRon6ZMOg851jiZdTAZR/view?usp=sharing",
+        "name": "Engineering Drawing",
+        "link": "https://drive.google.com/file/d/1G5YA4zHEUY-6EIo8qsfhWY8BRfllnzw-/view?usp=sharing",
         "link_type": "google_drive"
       },
       {
-        "name": "Stregth of Materials(New-BCE)",
-        "link": "https://drive.google.com/file/d/1rnARuS-sCSGxW18JyCPifzm2fgocBcVV/view?usp=sharing",
+        "name": "Stregth of Materials",
+        "link": "https://drive.google.com/file/d/1Je2k7jMzWalya_BH3hSZ6hUIaEGnpH0O/view?usp=sharing",
         "link_type": "google_drive"
       },
       {
-        "name": "Engineering Drawing(New-BCE)",
-        "link": "https://drive.google.com/file/d/1uF6lnBK1m2NY0ybHSElESUqpNfu9j2QE/view?usp=sharing",
+        "name": "Engineering Geology II",
+        "link": "https://drive.google.com/file/d/1-197i9QtsTItbUfG8vel1NufWK43xA-A/view?usp=sharing",
         "link_type": "google_drive"
       },
       {
-        "name": "Engineering Survey I(New-BCE)",
-        "link": "https://drive.google.com/file/d/1_jGIa_L3QWaUpL3HqLKmRkfheGkPRxvi/view?usp=sharing",
+        "name": "Engineering Survey I",
+        "link": "https://drive.google.com/file/d/1nOwFQoMYucLvkGr5QcF_B3QHn0ykNJh2/view?usp=sharing",
         "link_type": "google_drive"
       },
       {
-        "name": "Engineering Geology II(New-BCE)",
-        "link": "https://drive.google.com/file/d/1N-rc5vy6ieXb6nOCHILWgbphb1qdKzQ5/view?usp=sharing",
+        "name": "Engineering Chemistry",
+        "link": "https://drive.google.com/file/d/12jAOr_ONAT_fNa4cx37-A6ejn0eMWEno/view?usp=sharing",
         "link_type": "google_drive"
       },
       {
-        "name": "Engineering Physics(New-BCE)",
-        "link": "https://drive.google.com/file/d/16QUNF4VYT9jgGgrULQNkZTh6cF6m6jO-/view?usp=sharing",
+        "name": "Electronic Circuits",
+        "link": "https://drive.google.com/file/d/1qHW38FunQfE3xiBFQGQJFAIeCzAPXcuy/view?usp=sharing",
         "link_type": "google_drive"
       },
       {
-        "name": "Electric Circuits II(BEL New Course)",
-        "link": "https://drive.google.com/file/d/1uo1w1ZzTZdGKt9BmxtJGT_6qL3KSpwSC/view?usp=sharing",
+        "name": "Advanced Computer Programming",
+        "link": "https://drive.google.com/file/d/175JPj2lBuil4qwOTqkpvca7HEGRmckhG/view?usp=sharing",
         "link_type": "google_drive"
       },
       {
-        "name": "Electronics Circuits(BEL New Course)",
-        "link": "https://drive.google.com/file/d/1yQdmu7y8KgmQn3XOeLwAuUeFPckjTtdE/view?usp=sharing",
+        "name": "Electric Circuit II",
+        "link": "https://drive.google.com/file/d/1HNjDLdggirx0FMxn1F1WhpxUtFkxVI_6/view?usp=sharing",
+        "link_type": "google_drive"
+      },
+      {
+        "name": "Object Oriented Programming",
+        "link": "https://drive.google.com/file/d/11yYBX0PcHpRY8sODFLr81-W1R9yBZWlc/view?usp=sharing",
+        "link_type": "google_drive"
+      },
+      {
+        "name": "Digital Logic",
+        "link": "https://drive.google.com/file/d/1hd3S_4G3XQZPprxrVKGh-i6P_NuB9DMQ/view?usp=sharing",
+        "link_type": "google_drive"
+      },
+      {
+        "name": "Electronic Device and Circuits",
+        "link": "https://drive.google.com/file/d/1z7PE6YUOKb0TbcQ6hcuqrAT-yFyCK-WD/view?usp=sharing",
+        "link_type": "google_drive"
+      },
+      {
+        "name": "Electrical Circuits and Machines",
+        "link": "https://drive.google.com/file/d/197UxZp38BKhHPHM0MkeTyjmia35rRE_b/view?usp=sharing",
+        "link_type": "google_drive"
+      },
+      {
+        "name": "Engineering Mathematics II",
+        "link": "https://drive.google.com/file/d/1nfA-1ePAB8tSSdZaAQA3DWccvUwxl2IN/view?usp=sharing",
+        "link_type": "google_drive"
+      },
+      {
+        "name": "Engineering Drawing II",
+        "link": "https://drive.google.com/file/d/1gXoqkSOtMbSy-RopX0QA-EI2PUYDAegI/view?usp=sharing",
+        "link_type": "google_drive"
+      },
+      {
+        "name": "Basic Electronics Engineering",
+        "link": "https://drive.google.com/file/d/1XATa3ni9zrUq2gfl9MJftKGU7tVgbGY2/view?usp=sharing",
+        "link_type": "google_drive"
+      },
+      {
+        "name": "Engineering Physics",
+        "link": "https://drive.google.com/file/d/1AebHCUiVaRDtAMGtrcxbso4w5k-9DXJx/view?usp=sharing",
         "link_type": "google_drive"
       },
       {
@@ -163,68 +213,23 @@
         "link_type": "google_drive"
       },
       {
-        "name": "Engineering Physics",
-        "link": "https://drive.google.com/file/d/1AebHCUiVaRDtAMGtrcxbso4w5k-9DXJx/view?usp=sharing",
-        "link_type": "google_drive"
-      },
-      {
-        "name": "Basic Electronics Engineering",
-        "link": "https://drive.google.com/file/d/1XATa3ni9zrUq2gfl9MJftKGU7tVgbGY2/view?usp=sharing",
-        "link_type": "google_drive"
-      },
-      {
-        "name": "Electronics Devices and Circuits(New Course)",
-        "link": "https://drive.google.com/file/d/1uDwa-uyMrWwPjDMYCmN3q_zIzn6MhpwG/view?usp=sharing",
-        "link_type": "google_drive"
-      },
-      {
-        "name": "Engineering Drawing II",
-        "link": "https://drive.google.com/file/d/1gXoqkSOtMbSy-RopX0QA-EI2PUYDAegI/view?usp=sharing",
-        "link_type": "google_drive"
-      },
-      {
-        "name": "Engineering Mathematics II",
-        "link": "https://drive.google.com/file/d/1nfA-1ePAB8tSSdZaAQA3DWccvUwxl2IN/view?usp=sharing",
-        "link_type": "google_drive"
-      },
-      {
-        "name": "Engineering Mathematics II(New Course)",
-        "link": "https://drive.google.com/file/d/1Go390YUl-Dbqba2Vsr8-tn3NB6NCrNM6/view?usp=sharing",
-        "link_type": "google_drive"
-      },
-      {
-        "name": "Microprocessor",
-        "link": "https://drive.google.com/file/d/1G_R0etdQajEOZw1UHinMRzgwmnIlvNXw/view?usp=sharing",
-        "link_type": "google_drive"
-      },
-      {
-        "name": "Electric Circuits & Machine",
-        "link": "https://drive.google.com/file/d/1qgun7n3lCOJnowlD3YfXeOuF4xE2WBhQ/view?usp=sharing",
-        "link_type": "google_drive"
-      },
-      {
-        "name": "Object Oriented Programming",
-        "link": "https://drive.google.com/file/d/1x-PLCB1TWdPvGSEfXCTdCOu_9ouMzZ5j/view?usp=sharingg",
-        "link_type": "google_drive"
-      },
-      {
-        "name": "Fundamentals of Thermodynamics & Heat Transfer",
-        "link": "https://drive.google.com/file/d/1s_P-VxvbNEqvfa-fCtRdNinl8XkU_ixz/view?usp=sharing",
-        "link_type": "google_drive"
-      },
-      {
         "name": "Engineering Chemistry",
         "link": "https://drive.google.com/file/d/1ysX1gvmmphoJYdao_UcCtNy7d4xCrgLy/view?usp=sharing",
         "link_type": "google_drive"
       },
       {
-        "name": "Engineering Chemistry (New Course)",
-        "link": "https://drive.google.com/file/d/10EoqeX0-Ux10RaOTJvoBjcm_KnNa_V5N/view?usp=sharing",
+        "name": "Engineering Thermodynamics",
+        "link": "https://drive.google.com/file/d/1s_P-VxvbNEqvfa-fCtRdNinl8XkU_ixz/view?usp=sharing",
         "link_type": "google_drive"
       },
       {
-        "name": "Object Oriented Programming (New Course)",
-        "link": "https://drive.google.com/file/d/1BxB4Ozh1YUjYgY6xZyqCiugeigdA63G-/view?usp=sharing",
+        "name": "Micro-Processor",
+        "link": "https://drive.google.com/file/d/1G_R0etdQajEOZw1UHinMRzgwmnIlvNXw/view?usp=sharing",
+        "link_type": "google_drive"
+      },
+      {
+        "name": "Object Oriented Programming",
+        "link": "https://drive.google.com/file/d/1x-PLCB1TWdPvGSEfXCTdCOu_9ouMzZ5j/view?usp=sharingg",
         "link_type": "google_drive"
       }
     ]
@@ -233,198 +238,173 @@
     "semester": "3rd Semester",
     "subjects": [
       {
-        "name": "Engineering Mathematics III(New Course)",
-        "link": "https://drive.google.com/file/d/1eVuuxNIqGv28EmfR7SN0CWMbEJ4b8CFB/view?usp=sharing",
-        "link_type": "google_drive"
-      },
-      {
         "name": "Engineering Mathematics III",
-        "link": "https://drive.google.com/file/d/1sBcN_rDroPWYjLfWkO-GB8RR99mGlHjU/view?usp=sharing",
+        "link": "https://drive.google.com/file/d/1KUbdj786rrzA4cEsX_gsE2yA8tRF0mGm/view?usp=sharing",
         "link_type": "google_drive"
       },
       {
-        "name": "Numerial Methods (New)",
-        "link": "https://drive.google.com/file/d/1fOWQLacYdjCT9PKIQCZT1734FVKrlAfE/view?usp=drive_link",
+        "name": "Numerical Methods",
+        "link": "https://drive.google.com/file/d/1XRFidKUpD8c3IM68XlNV4NfSwd4dfFW8/view?usp=sharing",
         "link_type": "google_drive"
       },
       {
         "name": "Fluid Mechanics",
-        "link": "https://drive.google.com/file/d/1OWT8jSSPrcsx2oIAfgb9ZVgL9BHlDeP7/view?usp=sharing",
+        "link": "https://drive.google.com/file/d/1gIwCf0wB-5lIn3RrjNChE8iQSZhcGMbK/view?usp=sharing",
         "link_type": "google_drive"
       },
       {
-        "name": "Fluid Mechanics(New)",
-        "link": "https://drive.google.com/file/d/146nUjti4dapeLaNSszTBhkjFcrscM6Gs/view?usp=sharing",
+        "name": "Engineering Survey II",
+        "link": "https://drive.google.com/file/d/1q7mE6cv73hiJikG5Sxzcf7X3-vP6I8MT/view?usp=sharing",
         "link_type": "google_drive"
       },
       {
-        "name": "Theory of Structure I(New)",
-        "link": "https://drive.google.com/file/d/1y1p45ppSZmicQh7BOl9kbzfY_2cPlV8V/view?usp=sharing",
+        "name": "Computer Aided Civil Engineering Drawing",
+        "link": "https://drive.google.com/file/d/1RdtwgoWLxLDc2f5tadTDDnS6BMyjq-Fu/view?usp=sharing",
         "link_type": "google_drive"
       },
       {
-        "name": "Engineering Survey II (New)",
-        "link": "https://drive.google.com/file/d/1JbB5j2HNkYZG6bQYbpLTFzzQfENn_Lk-/view?usp=sharing",
+        "name": "Concrete Technology",
+        "link": "https://drive.google.com/file/d/1fLcXTdtbxtmvZE-I0VwL8qybYIPKMW03/view?usp=sharing",
         "link_type": "google_drive"
       },
       {
-        "name": "Computer Aided Civil Drawing (New)",
-        "link": "https://drive.google.com/file/d/1f0oFERtv0yjWiabsMk_pyFvgr-qcksqy/view?usp=sharing",
+        "name": "Theory of Structures I",
+        "link": "https://drive.google.com/file/d/1_0XaNA66_nFF6wmwWmfE7QYdTU21r94n/view?usp=sharing",
         "link_type": "google_drive"
       },
       {
-        "name": "Concrete Technology (New)",
-        "link": "https://drive.google.com/file/d/1k2_FL9Tg6sEQTtK-p8ZMI4ck82i0v6YE/view?usp=sharing",
+        "name": "Computer Graphics & Visualization",
+        "link": "https://drive.google.com/file/d/1fS4HnfjkCiY1p-3zQFxZwnXcQsPKkw0R/view?usp=sharing",
         "link_type": "google_drive"
       },
       {
-        "name": "Communication English (New)",
-        "link": "https://drive.google.com/file/d/1eIqW2u8sKX15l9qw8VjwjasTFa5bELy0/view?usp=sharing",
-        "link_type": "google_drive"
-      },
-      {
-        "name": "Computer Graphics and Visualization (New)",
-        "link": "https://drive.google.com/file/d/10YOeajPQbQcD0Fr7HZ-3N4dgdhRZTKiL/view?usp=sharing",
-        "link_type": "google_drive"
-      },
-      {
-        "name": "Foundation of Data Science (New)",
-        "link": "https://drive.google.com/file/d/1SFrJOyf0R5r3R4KtHz0iIuQOznUevP89/view?usp=sharing",
-        "link_type": "google_drive"
-      },
-      {
-        "name": "Theory of Computation (New)",
-        "link": "https://drive.google.com/file/d/1ImdaLz_MXyvjFcHBHr3Weue86vFUwkZ4/view?usp=sharing",
-        "link_type": "google_drive"
-      },
-      {
-        "name": "Microprocessors (New)",
-        "link": "https://drive.google.com/file/d/1X_NxFAaeEibKaUvgaDTKJxQdKW68wcC6/view?usp=sharing",
-        "link_type": "google_drive"
-      },
-      {
-        "name": "Advanced Electronics (New)(BEI)",
-        "link": "https://drive.google.com/file/d/1-ZypMyFpyE28WLbTW6jh0nDan_7wrh98/view?usp=sharing",
-        "link_type": "google_drive"
-      },
-      {
-        "name": "Control System(BEI)(New)",
-        "link": "https://drive.google.com/file/d/19fMGV2kCdvNZXOsWGkFYK8CSPbwmCns5/view?usp=sharing",
-        "link_type": "google_drive"
-      },
-      {
-        "name": "Instrumentation and Measurement(BEL)(New)",
-        "link": "https://drive.google.com/file/d/1bdf1Oq8TgnN8HATbP4rH_o-Mdv9ePPwZ/view?usp=sharing",
-        "link_type": "google_drive"
-      },
-      {
-        "name": "Electrical Machine I(BEL)(New)",
-        "link": "https://drive.google.com/file/d/1NdNu18NXZcb5Jr4tMm58ufYnvZ1s_EXW/view?usp=sharing",
-        "link_type": "google_drive"
-      },
-      {
-        "name": "Electrical Engineering Material(BEL)(New)",
-        "link": "https://drive.google.com/file/d/12BzHZr0UKllFgpesHx6HZlH_o7Igjr9w/view?usp=sharing",
-        "link_type": "google_drive"
-      },
-      {
-        "name": "Applied Dynamics",
-        "link": "https://drive.google.com/file/d/10mhIX3vujCRuojprTpjfvFZsQrzBspUs/view?usp=sharing",
-        "link_type": "google_drive"
-      },
-      {
-        "name": "Electrical Machine I (ENEE 202)(new course)",
-        "link": "https://drive.google.com/file/d/1GMvC0IvrOpuXxA4foQTTBw7-vfODxjDD/view?usp=sharing",
-        "link_type": "google_drive"
-      },
-      {
-        "name": "Engineering Geology",
-        "link": "https://drive.google.com/file/d/1lvzRBNkaY3DhFBUnrQgERzwfQVHyLgBH/view?usp=sharing",
-        "link_type": "google_drive"
-      },
-      {
-        "name": "Strength of Material",
-        "link": "https://drive.google.com/file/d/1M0Y_2LfrF_F5O16hoO3QwcT51OHffMNL/view?usp=sharing",
-        "link_type": "google_drive"
-      },
-      {
-        "name": "Surveying I",
-        "link": "https://drive.google.com/file/d/1Wk7eCxguS3f02acw0O-Hdcq-3YZI4io0/view?usp=sharing",
-        "link_type": "google_drive"
-      },
-      {
-        "name": "Civil Engineering Material",
-        "link": "https://drive.google.com/file/d/14K7F2NMqaHtV6RT4TfI-4K-mg0yKOriD/view?usp=sharing",
-        "link_type": "google_drive"
-      },
-      {
-        "name": "Object Oriented programming",
-        "link": "https://drive.google.com/file/d/1eb66sDnDlovV8oJ3qYxCxLnCXQTLF_gH/view?usp=sharing",
-        "link_type": "google_drive"
-      },
-      {
-        "name": "Electronic Devices and Circuits",
-        "link": "https://drive.google.com/file/d/1KlnSWyZUb7IyIJ7AwGR54jQdC8ai0DlD/view?usp=sharing",
-        "link_type": "google_drive"
-      },
-      {
-        "name": "Electromagnetics",
-        "link": "https://drive.google.com/file/d/1QNkJ98Qyu4gRKVi9b3PIWdLhK0eCn-kG/view?usp=sharing",
-        "link_type": "google_drive"
-      },
-      {
-        "name": "Electrical Engineering Materials(new course)",
-        "link": "https://drive.google.com/file/d/1jxsIKnzUOfCVJJsoTlKZDdNmjqJriypt/view?usp=sharing",
-        "link_type": "google_drive"
-      },
-      {
-        "name": "Electrical Engineering Materials",
-        "link": "https://drive.google.com/file/d/1-l7769IrPHZhnjwLj4gCWxT7RqCovfwO/view?usp=sharing",
-        "link_type": "google_drive"
-      },
-      {
-        "name": "Electric Circuit Theory",
-        "link": "https://drive.google.com/file/d/1y_MUXNBEN4Ajyjp07mIjNvlZCoXDqewb/view?usp=sharing",
-        "link_type": "google_drive"
-      },
-      {
-        "name": "Logic Circuit (ENEX 203)(New Course)",
-        "link": "https://drive.google.com/file/d/18aER3jxJR-qZ_lhVaTA911DzYzUVBe9I/view?usp=sharing",
-        "link_type": "google_drive"
-      },
-      {
-        "name": "Digital Logic",
-        "link": "https://drive.google.com/file/d/1DTlFQdLeCF4V63hbe4EA3OSdhfAeWBbl/view?usp=sharing",
-        "link_type": "google_drive"
-      },
-      {
-        "name": "Instrumentation and Measurement(New Course)",
-        "link": "https://drive.google.com/file/d/1y9pcFfAHTqQQZcDPQ_nasqfcMFDKi0bY/view?usp=sharing",
-        "link_type": "google_drive"
-      },
-      {
-        "name": "Instrumentation - BEI",
-        "link": "https://drive.google.com/file/d/1tWT6pukLSKXrXc8jjCUh-cdEnSfCDFaW/view?usp=sharing",
-        "link_type": "google_drive"
-      },
-      {
-        "name": "Control System- BEI, BAS",
-        "link": "https://drive.google.com/file/d/1ZBS6qeyZATlhLWl48eXP2jEC9Plg5ETp/view?usp=sharing",
-        "link_type": "google_drive"
-      },
-      {
-        "name": "Power System Analysis I (New Course)",
-        "link": "https://drive.google.com/file/d/1Np69kP2UczZVgpjqDwqFpeMJDRLFWEly/view?usp=sharing",
-        "link_type": "google_drive"
-      },
-      {
-        "name": "Probability and Statistics(BEI)",
-        "link": "https://drive.google.com/file/d/1dNMGrXPh1afUejKMjKfdOEmvK75PJGR8/view?usp=sharing",
+        "name": "Foundation of Data Science",
+        "link": "https://drive.google.com/file/d/1iQsjA35j0_6fVdFboAqwYu0FiCFQeJX7/view?usp=sharing",
         "link_type": "google_drive"
       },
       {
         "name": "Theory of Computation",
-        "link": "https://drive.google.com/file/d/1lhZ-ecCVNo-arSp-S-imZ47kHZgTeWBR/view?usp=sharing",
+        "link": "https://drive.google.com/file/d/1pHgZhG_Ab9clFZnqdDhI9AVlhjAXlnI8/view?usp=sharing",
+        "link_type": "google_drive"
+      },
+      {
+        "name": "Microprocessors",
+        "link": "https://drive.google.com/file/d/1MCwZAN8fujPyXAut56f3MJWqZgVjSm4h/view?usp=sharing",
+        "link_type": "google_drive"
+      },
+      {
+        "name": "Instrumentation & Measurement",
+        "link": "https://drive.google.com/file/d/1XjqnKEKPpEPDbq4DsYQ-lA3owxOBK1m7/view?usp=sharing",
+        "link_type": "google_drive"
+      },
+      {
+        "name": "Electrical Machine I",
+        "link": "https://drive.google.com/file/d/1xJERF00gBYvWIxegcATlJpfjrw3WCgCM/view?usp=sharing",
+        "link_type": "google_drive"
+      },
+      {
+        "name": "Electrical Engineering Material",
+        "link": "https://drive.google.com/file/d/1Ya87f_MjjAwd7OLhg1TT94cpjEtFsNgl/view?usp=sharing",
+        "link_type": "google_drive"
+      },
+      {
+        "name": "Power System Analysis I",
+        "link": "https://drive.google.com/file/d/17a3Uw887q2373-VWnLu5F8ITEK-f1g6n/view?usp=sharing",
+        "link_type": "google_drive"
+      },
+      {
+        "name": "Logic Circuit",
+        "link": "https://drive.google.com/file/d/1CvoZZuJ442lh74lN4NsTNqfevmIs_TZy/view?usp=sharing",
+        "link_type": "google_drive"
+      },
+      {
+        "name": "Communication English",
+        "link": "https://drive.google.com/file/d/1gacSOCiaRHJn9D0vheHqmQ7MzrCj0K6r/view?usp=sharing",
+        "link_type": "google_drive"
+      },
+      {
+        "name": "Engineering Mathematics III",
+        "link": "https://drive.google.com/file/d/1izz5-dhW6l38kpRFZRXhbG74D39STOLX/view?usp=sharing",
+        "link_type": "google_drive"
+      },
+      {
+        "name": "Applied Dynamics",
+        "link": "https://drive.google.com/file/d/1fn882Y1OjyWPYxNjhp2y7FK6FoX8vY0F/view?usp=sharing",
+        "link_type": "google_drive"
+      },
+      {
+        "name": "Engineering Geology",
+        "link": "https://drive.google.com/file/d/1H5a-2VoPHMWoJpXhjzVtQ9G_O--8Aygq/view?usp=sharing",
+        "link_type": "google_drive"
+      },
+      {
+        "name": "Strength of Material",
+        "link": "https://drive.google.com/file/d/1m-fFmQAX41lThmUH9SIfE19OynrnBkLn/view?usp=sharing",
+        "link_type": "google_drive"
+      },
+      {
+        "name": "Fluid Mechanics",
+        "link": "https://drive.google.com/file/d/1Q52SCa4AgQ1cwRY0w2t_oN2Iv69x1y0d/view?usp=sharing",
+        "link_type": "google_drive"
+      },
+      {
+        "name": "Civil Engineering Material",
+        "link": "https://drive.google.com/file/d/1-suvh-v4hufUJmJa9bOgHaeG_hrI3rBa/view?usp=sharing",
+        "link_type": "google_drive"
+      },
+      {
+        "name": "Surveying I",
+        "link": "https://drive.google.com/file/d/1C0dD3l3-bDTto9B1Tc-f6snWQxelk3Zq/view?usp=sharing",
+        "link_type": "google_drive"
+      },
+      {
+        "name": "Object Oriented programming",
+        "link": "https://drive.google.com/file/d/176Rp2FkFcpgAN_2OI-_HziyRocjYra87/view?usp=sharing",
+        "link_type": "google_drive"
+      },
+      {
+        "name": "Electronic Devices and Circuits",
+        "link": "https://drive.google.com/file/d/1BX-_OkRGoWD-dwmupRRe6-00t-C153By/view?usp=sharing",
+        "link_type": "google_drive"
+      },
+      {
+        "name": "Electromagnetics",
+        "link": "https://drive.google.com/file/d/1d-hU3C0yhZGMTUyI7HdEY7a-rVa80nKG/view?usp=sharing",
+        "link_type": "google_drive"
+      },
+      {
+        "name": "Electrical Engineering Materials",
+        "link": "https://drive.google.com/file/d/10wnu0ufeInVzEnPf8ehd_e2yptIiypOa/view?usp=sharing",
+        "link_type": "google_drive"
+      },
+      {
+        "name": "Electric Circuit Theory",
+        "link": "https://drive.google.com/file/d/15xkX6imZxIqMqBUO5MgC7-PnEUAPaAOP/view?usp=sharing",
+        "link_type": "google_drive"
+      },
+      {
+        "name": "Digital Logic",
+        "link": "https://drive.google.com/file/d/15_9wlnfo29pxMxO0rCeCDQXFw656Cih_/view?usp=sharing",
+        "link_type": "google_drive"
+      },
+      {
+        "name": "Instrumentation",
+        "link": "https://drive.google.com/file/d/1ZTLcRU4TKoaNGto-3CeTIU61V5DyGO1Q/view?usp=sharing",
+        "link_type": "google_drive"
+      },
+      {
+        "name": "Control System",
+        "link": "https://drive.google.com/file/d/18px_TDslALme_dzmYXVdCW3s8MO8Mi10/view?usp=sharing",
+        "link_type": "google_drive"
+      },
+      {
+        "name": "Probability and Statistics",
+        "link": "https://drive.google.com/file/d/1ylvKRiHBTtVDw5ekN1JQzkJiB3tIXNYg/view?usp=sharing",
+        "link_type": "google_drive"
+      },
+      {
+        "name": "Theory of Computation",
+        "link": "https://drive.google.com/file/d/1phXRdqj7KeCQ3enIqeiNDQMLV-JMafjg/view?usp=sharing",
         "link_type": "google_drive"
       }
     ]
@@ -433,200 +413,201 @@
     "semester": "4th Semester",
     "subjects": [
       {
-        "name": "Communication English (New Course)",
-        "link": "https://drive.google.com/file/d/1FKXIwWl_2GZe1HkHPmMkQXXo9Wfidu9E/view?usp=sharing",
+        "name": "Communication English",
+        "link": "https://drive.google.com/file/d/1l-hyLPd5zBLpqGbnxw0xbpqPBc3B0-pp/view?usp=sharing",
         "link_type": "google_drive"
       },
       {
-        "name": "Probability & Statistics(New Course)",
-        "link": "https://drive.google.com/file/d/1aSk1b3dH5pA1Ei3sahPNrLwfav69UVyC/view?usp=sharing",
-        "link_type": "google_drive"
-      },
-      {
-        "name": "Hydraulics(New Course)",
-        "link": "https://drive.google.com/file/d/1E-xmU9RGsF8QYZiHUs9VspHApLtfLWGi/view?usp=sharing",
-        "link_type": "google_drive"
-      },
-      {
-        "name": "Theory of Structures-ii (New Course)",
-        "link": "https://drive.google.com/file/d/13zMybP9JoDlkE9udTUpt8ZeH4hqyuGHC/view?usp=sharing",
-        "link_type": "google_drive"
-      },
-      {
-        "name": "Soil Mechanics (New Course)",
-        "link": "https://drive.google.com/file/d/1O4gzNy5ytCZSoMx7S3Ntm9G2ebLDRdR6/view?usp=sharing",
-        "link_type": "google_drive"
-      },
-      {
-        "name": "Water Supply Engineering (New Course)",
-        "link": "https://drive.google.com/file/d/1y4N2WZKUnIyy_3I3QmMKL_M8LiDPAJlZ/view?usp=sharing",
-        "link_type": "google_drive"
-      },
-      {
-        "name": "Building Technology (New Course)",
-        "link": "https://drive.google.com/file/d/152E23Dqi8Oi9znF8W1qKmWUs8GUMq3Kh/view?usp=sharing",
-        "link_type": "google_drive"
-      },
-      {
-        "name": "Numerical methods (New Course)",
-        "link": "https://drive.google.com/file/d/1MWA08oHkgD6rYt5yK5xImce3_zNhnAV2/view?usp=sharing",
-        "link_type": "google_drive"
-      },
-      {
-        "name": "Electrical Machine ii (New Course)",
-        "link": "https://drive.google.com/file/d/16LbGF6sjWDpIdwm-Y7za3mW9zYPb03mV/view?usp=sharing",
-        "link_type": "google_drive"
-      },
-      {
-        "name": "Power System Analysis ii (New Course)",
-        "link": "https://drive.google.com/file/d/1Q_h1VMOCnHUEPXOcElWWwY6DTL8WgPjo/view?usp=sharing",
-        "link_type": "google_drive"
-      },
-      {
-        "name": "Control System (New Course)",
-        "link": "https://drive.google.com/file/d/1gOgqeYlH7Ts8BXsBbF8Vb71jOFjMfFAG/view?usp=sharing",
-        "link_type": "google_drive"
-      },
-      {
-        "name": "Microprocessors & Microcontrollers (New Course)",
-        "link": "https://drive.google.com/file/d/1GPy9pDpt0KHFFFu4_kziNsy0PrQkX4-_/view?usp=sharing",
-        "link_type": "google_drive"
-      },
-      {
-        "name": "Discrete Structure (New Course)",
-        "link": "https://drive.google.com/file/d/14Ps4PEgVH8lKdJKtLNDm8yRFtW_F2rLV/view?usp=sharing",
-        "link_type": "google_drive"
-      },
-      {
-        "name": "Instrumentation (New Course)",
-        "link": "https://drive.google.com/file/d/1OmTouItSVy3VBjmWspFScc5Se8CPpynT/view?usp=sharing",
-        "link_type": "google_drive"
-      },
-      {
-        "name": "Computer Organization & Architecture (New Course)",
-        "link": "https://drive.google.com/file/d/1fRIg7QI8L4uOp_nm4WxPiCLEn2Uxl7Hk/view?usp=sharing",
-        "link_type": "google_drive"
-      },
-      {
-        "name": "Electromagnetics (New Course)",
-        "link": "https://drive.google.com/file/d/1TIjV8p2L4Twgw56Bk-WQ34j3ubz2napD/view?usp=sharing",
-        "link_type": "google_drive"
-      },
-      {
-        "name": "Signals & Systems (New Course)",
-        "link": "https://drive.google.com/file/d/1AcJWrWybn6ObGrAsiRigF7yWTTF5xMaM/view?usp=sharing",
-        "link_type": "google_drive"
-      },
-      {
-        "name": "Data Structure and Algorithm (New Course)",
-        "link": "https://drive.google.com/file/d/165JSeTcsasWtFoNbL9Fc3_LDdy-akzoU/view?usp=sharing",
-        "link_type": "google_drive"
-      },
-      {
-        "name": "Data Communication (New Course)",
-        "link": "https://drive.google.com/file/d/106EL8cjOrCKH0zHq4s1v18YjjCnYBe7F/view?usp=sharing",
-        "link_type": "google_drive"
-      },
-      {
-        "name": "Operating System (New Course)",
-        "link": "https://drive.google.com/file/d/1yVE5swxcoR2qhpEDl56VlM2tOmOwHNiF/view?usp=sharing",
-        "link_type": "google_drive"
-      },
-      {
-        "name": "Probability and Statistics",
-        "link": "https://drive.google.com/file/d/1Qzyl7K14snoexPrsaGhY9WEMoCNOC5A7/view?usp=sharing",
-        "link_type": "google_drive"
-      },
-      {
-        "name": "Building Drawing",
-        "link": "https://drive.google.com/file/d/1wzxyNVQ79ZlVA6cee9fLbJldsqXJcSCD/view?usp=sharing",
+        "name": "Probability & Statistics",
+        "link": "https://drive.google.com/file/d/1cHjcpX63NXiWWFlpescwoL0s-mvklqBn/view?usp=sharing",
         "link_type": "google_drive"
       },
       {
         "name": "Hydraulics",
-        "link": "https://drive.google.com/file/d/1bUV5QtPpwglwLxFRqrZpbrOYAKFBxZus/view?usp=sharing",
+        "link": "https://drive.google.com/file/d/1emQ8NcFeAKym4FmFaZCG-A3d6TXdnX9O/view?usp=sharing",
+        "link_type": "google_drive"
+      },
+      {
+        "name": "Theory of Structures II",
+        "link": "https://drive.google.com/file/d/1FfkgdNUztQk43UCGqGWliPm-iQQoWdgn/view?usp=sharing",
         "link_type": "google_drive"
       },
       {
         "name": "Soil Mechanics",
-        "link": "https://drive.google.com/file/d/1w6TNGLheODtuKx9MRQj4Dc_TJp_Ehlrm/view?usp=sharing",
+        "link": "https://drive.google.com/file/d/1xN7AB2ofqvJ1WQlTvX4wFL7Sg7IDDoox/view?usp=sharing",
         "link_type": "google_drive"
       },
       {
-        "name": "Surveying II",
-        "link": "https://drive.google.com/file/d/1y6iecNMz1Ra3fzXcQETZs4E5pXHFW0pj/view?usp=sharing",
+        "name": "Water Supply Engineering",
+        "link": "https://drive.google.com/file/d/1gVLa1Bqw9MpPPUdzdGmJ29dJUlGmY5p-/view?usp=sharing",
         "link_type": "google_drive"
       },
       {
-        "name": "Theory of Structure I",
-        "link": "https://drive.google.com/file/d/1XWLpRLK7TlMH_ST-vnJS2O1hHDLRP4iZ/view?usp=sharing",
-        "link_type": "google_drive"
-      },
-      {
-        "name": "Engineering Geology II",
-        "link": "https://drive.google.com/file/d/1bz1hmWTzPEn9HHdle_f2DT3bNuSlckRH/view?usp=sharing",
-        "link_type": "google_drive"
-      },
-      {
-        "name": "Instrumentation I",
-        "link": "https://drive.google.com/file/d/1aoo0xdD6fBYocI_UKpqvLeog0832z35W/view?usp=sharing",
+        "name": "Building Technology",
+        "link": "https://drive.google.com/file/d/1JPvZjaOQx_IOIebU2QkXBDGC26DHFtnj/view?usp=sharing",
         "link_type": "google_drive"
       },
       {
         "name": "Numerical Methods",
-        "link": "https://drive.google.com/file/d/1SOf-0NKC07aGru5C0KAcMlCaJwBta1Po/view?usp=sharing",
+        "link": "https://drive.google.com/file/d/1iT4BAMlnVQghkFIKe1UM3bmw3_B_kp_6/view?usp=sharing",
         "link_type": "google_drive"
       },
       {
-        "name": "Electrical Machines",
-        "link": "https://drive.google.com/file/d/1wScRQVq3CZRTLhQ_WNC4QBPgPQMmEtm9/view?usp=sharing",
+        "name": "Microprocessors and Microcontrollers",
+        "link": "https://drive.google.com/file/d/1y1hrhiZWqKGgNgCNMtDK32j_rLdJcFVT/view?usp=sharing",
         "link_type": "google_drive"
       },
       {
-        "name": "Microprocessor",
-        "link": "https://drive.google.com/file/d/1ov8mOqzjce6ROrYvxs1ZnLw4vzLgRqWb/view?usp=sharing",
+        "name": "control System",
+        "link": "https://drive.google.com/file/d/1HO6v7lGXWKhyK1fGwCtzdjJ9A6EdO6WB/view?usp=sharing",
         "link_type": "google_drive"
       },
       {
-        "name": "Power System Analysis I",
-        "link": "https://drive.google.com/file/d/1rCmfu7bSVw-4g1BKVeAXbFPgKcpH_w3X/view?usp=sharing",
+        "name": "Power System Analysis II",
+        "link": "https://drive.google.com/file/d/1Z41cV-ZDsN4qR_xM2XtR2EIkfvdbwN55/view?usp=sharing",
         "link_type": "google_drive"
       },
       {
-        "name": "Data Structure and Algorithum",
-        "link": "https://drive.google.com/file/d/1kcYBbMjcQR2CoWCSt-1cSbgoW75A7Ih_/view?usp=sharing",
+        "name": "Electric Machine II",
+        "link": "https://drive.google.com/file/d/11DRU1OBiENwSyKFniSF0KZUxPt3PdnaM/view?usp=sharing",
+        "link_type": "google_drive"
+      },
+      {
+        "name": "Instrumentation",
+        "link": "https://drive.google.com/file/d/1_Gl0fM0Y2yk6RbONOsJWiTM22nMe16sP/view?usp=sharing",
+        "link_type": "google_drive"
+      },
+      {
+        "name": "Electromagnetics",
+        "link": "https://drive.google.com/file/d/1pDJvFYD2kHBJjCqISIs9-hRjnlmO5T3t/view?usp=sharing",
+        "link_type": "google_drive"
+      },
+      {
+        "name": "Data Structure and Algorithm",
+        "link": "https://drive.google.com/file/d/1-1teNSWhVoz6kUr-xeC_UBzL8aTsMWRo/view?usp=sharing",
+        "link_type": "google_drive"
+      },
+      {
+        "name": "Data Communication",
+        "link": "https://drive.google.com/file/d/1cRjoTeqs9bVVOdhljbAo0BGfM6IKsd1Y/view?usp=sharing",
+        "link_type": "google_drive"
+      },
+      {
+        "name": "Operating System",
+        "link": "https://drive.google.com/file/d/1xe1krF1hOK-YmOoR4dd3mbFIcz79oL6p/view?usp=sharing",
         "link_type": "google_drive"
       },
       {
         "name": "Discrete Structure",
-        "link": "https://drive.google.com/file/d/1oohPCpPT3thB3210yUPAPz5yN70kr4R3/view?usp=sharing",
+        "link": "https://drive.google.com/file/d/1Jg6pU6XdBCp9QVmCUxcZxvamdh4Q_5En/view?usp=sharing",
         "link_type": "google_drive"
+      },
+      {
+        "name": "Computer Organization & Architecture",
+        "link": "https://drive.google.com/file/d/1_2ucMWSIQ8kyx8P7WPNRYIwfXaY-KDSJ/view?usp=sharing",
+        "link_type": "google_drive"
+      },
+      {
+        "name": "Signals and Systems",
+        "link": "https://drive.google.com/file/d/14oUphyCYvtwf3MqmNPpNTQI3zkWWgtFO/view?usp=sharing",
+        "link_type": "google_drive"
+      },
+      {
+        "name": "Probability & Statistics",
+        "link": "https://drive.google.com/file/d/1-xTf-pUSInGPuLrwMMiVPhLTjtJw0-Xb/view?usp=sharing",
+        "link_type": "google_drive"
+      },
+      {
+        "name": "Building Technology",
+        "link": "https://drive.google.com/file/d/1xkQFxaIpGPjRCZpCCARlr-JdA3abLDqI/view?usp=sharing",
+        "link_type": "google_drive"
+      },
+      {
+        "name": "Hydraulics",
+        "link": "https://drive.google.com/file/d/1Bu2cPRELjdnV-cDNMDzrhsDJEvN2YPl4/view?usp=sharing",
+        "link_type": "google_drive"
+      },
+      {
+        "name": "Soil Mechanics",
+        "link": "https://drive.google.com/file/d/1Nl8BU6wZS07UFmP2nEoj5ayu66_CUTty/view?usp=sharing",
+        "link_type": "google_drive"
+      },
+      {
+        "name": "Surveying II",
+        "link": "https://drive.google.com/file/d/1E2aHlVMkJHp75k3CrCkoZehGstTZ4meI/view?usp=sharing",
+        "link_type": "google_drive"
+      },
+      {
+        "name": "Theory of Structure I",
+        "link": "https://nceedunp-my.sharepoint.com/:b:/g/personal/bharat_nce_edu_np/IQCe9KMMCog3T4LHU7vMiZXgAUju2COp2JIK3yQiDuetA-0?e=kjAWcn",
+        "link_type": "sharepoint"
+      },
+      {
+        "name": "Engineering Geology II",
+        "link": "https://nceedunp-my.sharepoint.com/:b:/g/personal/bharat_nce_edu_np/IQBPIYMGwZKuS7355FI3tLcPAYUWKosUMHgZGByrivD-Ra0?e=qojrgI",
+        "link_type": "sharepoint"
+      },
+      {
+        "name": "Instrumentation I",
+        "link": "https://nceedunp-my.sharepoint.com/:b:/g/personal/bharat_nce_edu_np/IQBMLkMxDUsJQ6Sb1Cj2y_oUAcyiDkSw3920WmsscDl8K1A?e=9y0RrL",
+        "link_type": "sharepoint"
+      },
+      {
+        "name": "Numerical Methods",
+        "link": "https://nceedunp-my.sharepoint.com/:b:/g/personal/bharat_nce_edu_np/IQAl6Ki43KweQ6JOtzZW4ADlAcpcT1LQkQLMQUUbZ33TGvs?e=1AJa6c",
+        "link_type": "sharepoint"
+      },
+      {
+        "name": "Electrical Machines",
+        "link": "https://nceedunp-my.sharepoint.com/:b:/g/personal/bharat_nce_edu_np/IQDfyXoU1W7ERbR2dPqilj4DAcNyQtrSeCst3g2aUKuKfzk?e=2UVNkF",
+        "link_type": "sharepoint"
+      },
+      {
+        "name": "Microprocessor",
+        "link": "https://nceedunp-my.sharepoint.com/:b:/g/personal/bharat_nce_edu_np/IQCnZpWCA-59QaZ4oOfNTf6kARsvzRZlwh4h9HNMWr_HELg?e=8VK2eZ",
+        "link_type": "sharepoint"
+      },
+      {
+        "name": "Power System Analysis I",
+        "link": "https://nceedunp-my.sharepoint.com/:b:/g/personal/bharat_nce_edu_np/IQAKPQPzyAJ2T7dskj3LVlBGAbPKzfG2RsE5EVa8g79aASc?e=Ek21ay",
+        "link_type": "sharepoint"
+      },
+      {
+        "name": "Data Structure and Algorithum",
+        "link": "https://drive.google.com/file/d/1-1teNSWhVoz6kUr-xeC_UBzL8aTsMWRo/view?usp=sharing",
+        "link_type": "google_drive"
+      },
+      {
+        "name": "Discrete Structure",
+        "link": "https://nceedunp-my.sharepoint.com/:b:/g/personal/bharat_nce_edu_np/IQBFFHwkj8SRRqG_Umbh1hRoAfjnfWDh84yD5sEkcxdcK0U?e=l3cmOl",
+        "link_type": "sharepoint"
       },
       {
         "name": "Advanced Electronics",
-        "link": "https://drive.google.com/file/d/1gW1CH4o-7of4wP0nG386Bn2fn6upKBm0/view?usp=sharing",
-        "link_type": "google_drive"
+        "link": "https://nceedunp-my.sharepoint.com/:b:/g/personal/bharat_nce_edu_np/IQAZwKjehQ_5T6vCbk8dII-tAQE2ZT3KQZly9s0rIaojc8w?e=brmBzH",
+        "link_type": "sharepoint"
       },
       {
         "name": "Applied Mathematics",
-        "link": "https://drive.google.com/file/d/1xl4CawIZ0os5HJ7r6Y78c5J1tISpGQ8-/view?usp=sharing",
-        "link_type": "google_drive"
+        "link": "https://nceedunp-my.sharepoint.com/:b:/g/personal/bharat_nce_edu_np/IQAMzhHvlrL6TYrY5xXbQPsnAeGcnhzJtwymoTZfUnkAr3E?e=6wxTqq",
+        "link_type": "sharepoint"
       },
       {
-        "name": "Electrical Machine I for BEL",
-        "link": "https://drive.google.com/file/d/1EqUPQ5L84MygqcimQyGTZRAANWUcmpUT/view?usp=sharing",
-        "link_type": "google_drive"
+        "name": "Electrical Machine I",
+        "link": "https://nceedunp-my.sharepoint.com/:b:/g/personal/bharat_nce_edu_np/IQDClPh_QQsWRYvDFN4f-4woAd0QYv2A9z8JpcfEQ45mXjk?e=knGROS",
+        "link_type": "sharepoint"
       },
       {
-        "name": "Computer Graphics (BEI)",
-        "link": "https://drive.google.com/file/d/1Lfqx-pdj_KhjIctSbuqeARIq1lbZ_wSP/view?usp=sharing",
-        "link_type": "google_drive"
+        "name": "Computer Graphics",
+        "link": "https://nceedunp-my.sharepoint.com/:b:/g/personal/bharat_nce_edu_np/IQCtOzJO7jD1RJKBwwuHTpoJAWCID8gdr_qiBpTPMgzFcpE?e=jjgPWz",
+        "link_type": "sharepoint"
       },
       {
-        "name": "Power System (BEX)",
+        "name": "Power System",
         "link": "https://drive.google.com/file/d/13s8hfmpuUdAeEUpIl9_W2ijLwbmn_T_7/view?usp=sharing",
         "link_type": "google_drive"
       }
     ]
   }
+
 ]
